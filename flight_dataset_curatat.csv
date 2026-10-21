@@ -1,0 +1,5001 @@
+Source,Price,Airline,Destination
+Banglore,3897,IndiGo,New Delhi
+Kolkata,7662,Air India,Banglore
+Delhi,13882,Jet Airways,Cochin
+Kolkata,6218,IndiGo,Banglore
+Banglore,13302,IndiGo,New Delhi
+Kolkata,3873,SpiceJet,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Banglore,22270,Jet Airways,New Delhi
+Banglore,11087,Jet Airways,New Delhi
+Delhi,8625,Multiple carriers,Cochin
+Delhi,8907,Air India,Cochin
+Kolkata,4174,IndiGo,Banglore
+Chennai,4667,Air India,Kolkata
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,14011,Air India,Cochin
+Delhi,5830,SpiceJet,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,13381,Air India,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,19495,GoAir,Cochin
+Banglore,6955,Air India,New Delhi
+Banglore,3943,IndiGo,Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,7757,Jet Airways,Banglore
+Delhi,13292,Jet Airways,Cochin
+Delhi,8238,IndiGo,Cochin
+Delhi,7682,GoAir,Cochin
+Banglore,4668,Vistara,Delhi
+Chennai,3687,Vistara,Kolkata
+Chennai,3687,Vistara,Kolkata
+Kolkata,13227,Air India,Banglore
+Banglore,4423,IndiGo,Delhi
+Delhi,10919,Jet Airways,Cochin
+Delhi,12373,Jet Airways,Cochin
+Delhi,5894,IndiGo,Cochin
+Kolkata,4649,SpiceJet,Banglore
+Kolkata,6245,Air India,Banglore
+Banglore,19225,Jet Airways,New Delhi
+Delhi,14924,Jet Airways,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Banglore,8714,Air India,New Delhi
+Delhi,12373,Jet Airways,Cochin
+Banglore,3383,Air Asia,Delhi
+Delhi,13062,Multiple carriers,Cochin
+Banglore,3527,SpiceJet,New Delhi
+Banglore,3943,IndiGo,Delhi
+Chennai,4667,Air India,Kolkata
+Kolkata,6117,Air India,Banglore
+Delhi,11150,Jet Airways,Cochin
+Delhi,7202,Jet Airways,Cochin
+Kolkata,12121,Jet Airways,Banglore
+Banglore,4377,IndiGo,New Delhi
+Banglore,3943,IndiGo,Delhi
+Banglore,4483,Air Asia,Delhi
+Kolkata,14231,Jet Airways,Banglore
+Banglore,17345,Air India,New Delhi
+Chennai,7414,Vistara,Kolkata
+Delhi,8073,Multiple carriers,Cochin
+Mumbai,12395,Vistara,Hyderabad
+Kolkata,8366,Air India,Banglore
+Delhi,5117,Air India,Cochin
+Delhi,12524,Multiple carriers,Cochin
+Delhi,7191,IndiGo,Cochin
+Chennai,3687,Vistara,Kolkata
+Delhi,5894,IndiGo,Cochin
+Banglore,5403,Vistara,Delhi
+Mumbai,3625,Air India,Hyderabad
+Delhi,10861,Air India,Cochin
+Chennai,6297,IndiGo,Kolkata
+Mumbai,5678,Jet Airways,Hyderabad
+Banglore,9134,Jet Airways,New Delhi
+Delhi,10791,Multiple carriers,Cochin
+Delhi,12819,Jet Airways,Cochin
+Delhi,6893,IndiGo,Cochin
+Banglore,7240,Vistara,New Delhi
+Banglore,3898,GoAir,Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Chennai,3332,SpiceJet,Kolkata
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7229,Jet Airways,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Delhi,5894,IndiGo,Cochin
+Delhi,10197,Multiple carriers,Cochin
+Banglore,13712,Jet Airways,New Delhi
+Delhi,5636,IndiGo,Cochin
+Delhi,13014,Jet Airways,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Kolkata,10703,Jet Airways,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Delhi,17057,Multiple carriers,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Delhi,13748,Air India,Cochin
+Kolkata,4880,Air India,Banglore
+Chennai,3540,IndiGo,Kolkata
+Banglore,3257,SpiceJet,Delhi
+Banglore,6478,Jet Airways,Delhi
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,14300,Jet Airways,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,14939,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Kolkata,6528,Air India,Banglore
+Banglore,6121,Air India,Delhi
+Delhi,13029,Jet Airways,Cochin
+Delhi,11421,Multiple carriers,Cochin
+Delhi,7574,Multiple carriers,Cochin
+Delhi,11596,Air India,Cochin
+Delhi,15129,Jet Airways,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Banglore,5780,IndiGo,Delhi
+Kolkata,9397,Vistara,Banglore
+Delhi,17024,Jet Airways,Cochin
+Delhi,5281,GoAir,Cochin
+Delhi,10348,Multiple carriers,Cochin
+Delhi,12677,Air India,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Banglore,4668,Vistara,Delhi
+Delhi,15554,Jet Airways,Cochin
+Banglore,3971,SpiceJet,Delhi
+Mumbai,3100,Air India,Hyderabad
+Kolkata,9663,Jet Airways,Banglore
+Delhi,27430,Air India,Cochin
+Chennai,3540,IndiGo,Kolkata
+Kolkata,10676,Air India,Banglore
+Kolkata,13044,Jet Airways,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Chennai,3597,IndiGo,Kolkata
+Banglore,5932,Air India,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,6216,Vistara,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,14067,Multiple carriers,Cochin
+Delhi,15129,Jet Airways,Cochin
+Delhi,13376,Jet Airways,Cochin
+Delhi,10441,Air India,Cochin
+Banglore,4030,Jet Airways,Delhi
+Delhi,17024,Jet Airways,Cochin
+Delhi,13017,Multiple carriers,Cochin
+Kolkata,6686,GoAir,Banglore
+Delhi,5636,IndiGo,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,9486,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,15318,Jet Airways,Cochin
+Delhi,5117,Air India,Cochin
+Delhi,6147,IndiGo,Cochin
+Delhi,7005,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,9270,Jet Airways,Cochin
+Banglore,3898,GoAir,Delhi
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,10697,Air India,Banglore
+Delhi,14300,Jet Airways,Cochin
+Banglore,8855,IndiGo,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,17024,Jet Airways,Cochin
+Kolkata,9314,Jet Airways,Banglore
+Banglore,4777,IndiGo,New Delhi
+Kolkata,7662,Air India,Banglore
+Delhi,6442,IndiGo,Cochin
+Delhi,5264,SpiceJet,Cochin
+Delhi,12898,Jet Airways,Cochin
+Mumbai,6092,Air India,Hyderabad
+Banglore,3311,SpiceJet,Delhi
+Delhi,6540,Jet Airways,Cochin
+Banglore,3419,IndiGo,Delhi
+Delhi,5177,Jet Airways,Cochin
+Delhi,8246,Air India,Cochin
+Kolkata,14676,Jet Airways,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,13044,Jet Airways,Banglore
+Delhi,5073,IndiGo,Cochin
+Kolkata,9345,Vistara,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,14277,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,13727,Multiple carriers,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Chennai,3858,IndiGo,Kolkata
+Delhi,4812,SpiceJet,Cochin
+Delhi,5775,IndiGo,Cochin
+Kolkata,10539,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Banglore,3383,Air Asia,Delhi
+Banglore,8738,IndiGo,New Delhi
+Delhi,7165,Air India,Cochin
+Delhi,6412,IndiGo,Cochin
+Banglore,8016,Jet Airways,Delhi
+Banglore,11087,Jet Airways,New Delhi
+Chennai,3543,SpiceJet,Kolkata
+Kolkata,12471,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Banglore,4441,Air India,New Delhi
+Delhi,12537,Multiple carriers,Cochin
+Kolkata,10091,GoAir,Banglore
+Banglore,6961,Air India,Delhi
+Delhi,5013,IndiGo,Cochin
+Delhi,6934,Air India,Cochin
+Delhi,10877,Multiple carriers,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,7048,IndiGo,Cochin
+Banglore,4878,Vistara,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,5583,SpiceJet,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Delhi,7677,Multiple carriers,Cochin
+Delhi,6842,IndiGo,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Kolkata,9555,Vistara,Banglore
+Banglore,4077,IndiGo,Delhi
+Banglore,7229,Jet Airways,Delhi
+Delhi,12192,Multiple carriers,Cochin
+Banglore,5911,Air India,Delhi
+Delhi,8372,Air India,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,14323,Multiple carriers,Cochin
+Delhi,13014,Jet Airways,Cochin
+Delhi,13591,Air India,Cochin
+Delhi,18799,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Mumbai,1965,SpiceJet,Hyderabad
+Mumbai,4995,Jet Airways,Hyderabad
+Kolkata,14641,Air India,Banglore
+Kolkata,4460,Air India,Banglore
+Delhi,10191,Air India,Cochin
+Delhi,13843,Jet Airways,Cochin
+Delhi,6349,IndiGo,Cochin
+Kolkata,4409,Air Asia,Banglore
+Delhi,17024,Jet Airways,Cochin
+Delhi,13727,Multiple carriers,Cochin
+Banglore,8855,IndiGo,New Delhi
+Delhi,12524,Multiple carriers,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Chennai,4842,Vistara,Kolkata
+Banglore,3943,IndiGo,Delhi
+Delhi,10577,Jet Airways,Cochin
+Delhi,6979,IndiGo,Cochin
+Chennai,11982,Vistara,Kolkata
+Delhi,5264,SpiceJet,Cochin
+Delhi,8001,Vistara,Cochin
+Delhi,10651,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,6601,Multiple carriers,Cochin
+Delhi,6587,Air India,Cochin
+Mumbai,3173,SpiceJet,Hyderabad
+Banglore,5228,Air India,Delhi
+Banglore,5769,Jet Airways,Delhi
+Delhi,14714,Jet Airways,Cochin
+Delhi,13014,Jet Airways,Cochin
+Banglore,3359,IndiGo,Delhi
+Banglore,6722,GoAir,New Delhi
+Kolkata,4462,IndiGo,Banglore
+Delhi,6171,IndiGo,Cochin
+Kolkata,12303,Air India,Banglore
+Delhi,7695,Multiple carriers,Cochin
+Delhi,5684,IndiGo,Cochin
+Kolkata,8366,Air India,Banglore
+Chennai,19630,Air India,Kolkata
+Banglore,13502,Jet Airways,New Delhi
+Kolkata,14781,Jet Airways,Banglore
+Delhi,6513,Multiple carriers,Cochin
+Delhi,9929,Air India,Cochin
+Delhi,18275,Multiple carriers,Cochin
+Delhi,4487,Air India,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Mumbai,2575,Air India,Hyderabad
+Kolkata,8224,SpiceJet,Banglore
+Delhi,8991,Air India,Cochin
+Delhi,5000,IndiGo,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Delhi,14042,Air India,Cochin
+Banglore,4030,Jet Airways,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,7308,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Banglore,12778,Air India,New Delhi
+Delhi,14871,IndiGo,Cochin
+Delhi,8708,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,4129,SpiceJet,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Banglore,7229,Jet Airways,Delhi
+Banglore,7832,Jet Airways,New Delhi
+Chennai,3859,SpiceJet,Kolkata
+Delhi,9001,Multiple carriers,Cochin
+Banglore,4878,Vistara,Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Banglore,4668,Vistara,Delhi
+Kolkata,5216,Air Asia,Banglore
+Delhi,10368,Jet Airways,Cochin
+Delhi,8146,IndiGo,Cochin
+Delhi,12242,Jet Airways,Cochin
+Banglore,9134,Jet Airways,New Delhi
+Delhi,10939,Air India,Cochin
+Delhi,11753,Air India,Cochin
+Kolkata,4174,SpiceJet,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Kolkata,9899,Jet Airways,Banglore
+Delhi,14871,IndiGo,Cochin
+Chennai,7295,IndiGo,Kolkata
+Delhi,13465,Air India,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Delhi,7198,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,4148,IndiGo,Banglore
+Banglore,8016,Jet Airways,Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,11507,Jet Airways,New Delhi
+Kolkata,14781,Jet Airways,Banglore
+Delhi,16079,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,15353,Multiple carriers,Cochin
+Banglore,7303,IndiGo,New Delhi
+Kolkata,6197,SpiceJet,Banglore
+Kolkata,8996,Air India,Banglore
+Delhi,6528,IndiGo,Cochin
+Banglore,4239,GoAir,Delhi
+Kolkata,4148,IndiGo,Banglore
+Banglore,3971,SpiceJet,Delhi
+Kolkata,5192,Air Asia,Banglore
+Delhi,9483,Jet Airways,Cochin
+Delhi,18804,Jet Airways,Cochin
+Delhi,5201,Air India,Cochin
+Delhi,16079,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,6795,Multiple carriers,Cochin
+Kolkata,10953,Jet Airways,Banglore
+Delhi,15965,Multiple carriers,Cochin
+Delhi,9968,Air India,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,16079,Jet Airways,Cochin
+Delhi,11507,Jet Airways,Cochin
+Kolkata,11542,Air India,Banglore
+Banglore,7229,Jet Airways,Delhi
+Banglore,4544,Jet Airways,Delhi
+Delhi,6496,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Banglore,13439,Air India,New Delhi
+Delhi,6540,Jet Airways,Cochin
+Banglore,4591,IndiGo,Delhi
+Banglore,4437,IndiGo,New Delhi
+Delhi,6151,Air Asia,Cochin
+Banglore,7754,Jet Airways,Delhi
+Delhi,10262,Jet Airways,Cochin
+Banglore,8016,Jet Airways,Delhi
+Kolkata,4781,SpiceJet,Banglore
+Banglore,4668,Vistara,Delhi
+Banglore,14594,Air India,New Delhi
+Kolkata,14231,Jet Airways,Banglore
+Delhi,8425,Air India,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Chennai,7295,IndiGo,Kolkata
+Kolkata,5162,Air Asia,Banglore
+Banglore,6860,IndiGo,New Delhi
+Delhi,6216,Vistara,Cochin
+Kolkata,5192,Air Asia,Banglore
+Banglore,4823,IndiGo,Delhi
+Banglore,3919,SpiceJet,Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,9315,Multiple carriers,Cochin
+Delhi,11667,Multiple carriers,Cochin
+Kolkata,6224,Jet Airways,Banglore
+Kolkata,13349,Air India,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Delhi,15603,Multiple carriers,Cochin
+Delhi,15129,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,8452,Vistara,Banglore
+Delhi,12524,Multiple carriers,Cochin
+Chennai,3384,SpiceJet,Kolkata
+Delhi,10262,Jet Airways,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Delhi,16079,Jet Airways,Cochin
+Delhi,13292,Jet Airways,Cochin
+Delhi,6751,Air Asia,Cochin
+Delhi,8669,Air India,Cochin
+Delhi,14871,IndiGo,Cochin
+Delhi,12898,Jet Airways,Cochin
+Banglore,3919,SpiceJet,Delhi
+Delhi,36983,Multiple carriers,Cochin
+Chennai,3597,IndiGo,Kolkata
+Banglore,10741,Air India,New Delhi
+Kolkata,11432,Air India,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Delhi,13292,Jet Airways,Cochin
+Delhi,10493,Air India,Cochin
+Banglore,7631,GoAir,New Delhi
+Delhi,13381,Air India,Cochin
+Kolkata,13731,Jet Airways,Banglore
+Delhi,11911,Air India,Cochin
+Banglore,4591,IndiGo,Delhi
+Delhi,14848,Multiple carriers,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Delhi,12392,Air India,Cochin
+Kolkata,13044,Jet Airways,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,12242,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,11105,Vistara,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Delhi,13014,Jet Airways,Cochin
+Delhi,15411,Multiple carriers,Cochin
+Delhi,16289,Jet Airways,Cochin
+Delhi,6442,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,5678,Jet Airways,Hyderabad
+Banglore,6906,IndiGo,Delhi
+Chennai,3543,SpiceJet,Kolkata
+Delhi,14714,Jet Airways,Cochin
+Banglore,11793,Vistara Premium economy,New Delhi
+Delhi,14323,Multiple carriers,Cochin
+Banglore,3971,SpiceJet,Delhi
+Kolkata,8452,Vistara,Banglore
+Banglore,5403,Vistara,Delhi
+Delhi,13727,Multiple carriers,Cochin
+Kolkata,12639,Air India,Banglore
+Banglore,5198,Jet Airways,Delhi
+Banglore,4878,Vistara,Delhi
+Delhi,12373,Jet Airways,Cochin
+Delhi,8552,Multiple carriers,Cochin
+Delhi,6741,Vistara,Cochin
+Delhi,6481,Multiple carriers,Cochin
+Delhi,7354,Multiple carriers,Cochin
+Banglore,5228,Air India,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,6347,IndiGo,Cochin
+Banglore,5013,Air India,New Delhi
+Kolkata,9663,Jet Airways,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,13381,Air India,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,13013,Air India,Cochin
+Delhi,15339,Jet Airways,Cochin
+Banglore,4937,GoAir,Delhi
+Delhi,6818,IndiGo,Cochin
+Delhi,10441,Air India,Cochin
+Delhi,5177,Jet Airways,Cochin
+Chennai,3858,IndiGo,Kolkata
+Kolkata,6534,IndiGo,Banglore
+Delhi,6795,Multiple carriers,Cochin
+Delhi,9736,Multiple carriers,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,4957,SpiceJet,Cochin
+Banglore,7648,IndiGo,New Delhi
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,5618,IndiGo,Banglore
+Delhi,7408,Multiple carriers,Cochin
+Delhi,13774,Air Asia,Cochin
+Banglore,4668,Vistara,Delhi
+Delhi,13082,Jet Airways,Cochin
+Delhi,8669,Air India,Cochin
+Delhi,6316,IndiGo,Cochin
+Delhi,12583,Jet Airways,Cochin
+Banglore,7923,Vistara,New Delhi
+Delhi,7378,GoAir,Cochin
+Banglore,4878,Vistara,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7229,Jet Airways,Delhi
+Delhi,6297,SpiceJet,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Delhi,13727,Multiple carriers,Cochin
+Kolkata,6643,SpiceJet,Banglore
+Delhi,10197,Multiple carriers,Cochin
+Kolkata,4911,SpiceJet,Banglore
+Chennai,6482,IndiGo,Kolkata
+Banglore,26890,Jet Airways,New Delhi
+Kolkata,3717,IndiGo,Banglore
+Chennai,3597,IndiGo,Kolkata
+Banglore,10846,Air India,New Delhi
+Banglore,14069,Air India,New Delhi
+Delhi,5177,Jet Airways,Cochin
+Delhi,14641,Air India,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,5704,Air India,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,5406,Jet Airways,Cochin
+Kolkata,8610,Vistara,Banglore
+Delhi,14237,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,12373,Jet Airways,Cochin
+Delhi,8372,Air India,Cochin
+Delhi,17024,Jet Airways,Cochin
+Mumbai,3100,Air India,Hyderabad
+Delhi,14053,Jet Airways,Cochin
+Chennai,3540,IndiGo,Kolkata
+Kolkata,9345,Vistara,Banglore
+Delhi,10368,Jet Airways,Cochin
+Banglore,26890,Jet Airways,New Delhi
+Mumbai,5755,SpiceJet,Hyderabad
+Banglore,7832,Jet Airways,New Delhi
+Kolkata,14388,Jet Airways,Banglore
+Delhi,8839,Air India,Cochin
+Delhi,22096,Air India,Cochin
+Chennai,3687,Vistara,Kolkata
+Delhi,9627,Multiple carriers,Cochin
+Delhi,13542,Multiple carriers,Cochin
+Banglore,4423,IndiGo,Delhi
+Delhi,8899,IndiGo,Cochin
+Delhi,5583,SpiceJet,Cochin
+Delhi,6752,Air Asia,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Banglore,7832,Jet Airways,New Delhi
+Kolkata,10991,Air India,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Banglore,3398,GoAir,Delhi
+Delhi,5201,Air India,Cochin
+Kolkata,13873,Air India,Banglore
+Delhi,7384,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,10031,Jet Airways,Banglore
+Kolkata,12384,Jet Airways,Banglore
+Kolkata,7757,Jet Airways,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Chennai,7298,SpiceJet,Kolkata
+Banglore,7229,Jet Airways,Delhi
+Kolkata,4174,IndiGo,Banglore
+Kolkata,5699,IndiGo,Banglore
+Kolkata,4880,Air India,Banglore
+Delhi,15284,Air India,Cochin
+Kolkata,13759,Jet Airways,Banglore
+Kolkata,16092,Vistara,Banglore
+Mumbai,4392,IndiGo,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,5048,GoAir,Delhi
+Kolkata,11096,Air India,Banglore
+Delhi,5073,IndiGo,Cochin
+Delhi,19828,Jet Airways,Cochin
+Chennai,3739,Vistara,Kolkata
+Delhi,10598,Air India,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,8610,Vistara,Banglore
+Delhi,6216,Vistara,Cochin
+Banglore,6961,Air India,Delhi
+Kolkata,10703,Jet Airways,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,4488,IndiGo,Banglore
+Delhi,7408,Multiple carriers,Cochin
+Delhi,5443,Jet Airways,Cochin
+Kolkata,10539,Jet Airways,Banglore
+Delhi,7723,Multiple carriers,Cochin
+Delhi,15411,Multiple carriers,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,4804,IndiGo,Banglore
+Mumbai,4050,Jet Airways,Hyderabad
+Kolkata,14151,Jet Airways,Banglore
+Delhi,4957,SpiceJet,Cochin
+Banglore,7591,Air India,New Delhi
+Kolkata,11134,Jet Airways,Banglore
+Delhi,6600,IndiGo,Cochin
+Banglore,4966,Air India,New Delhi
+Delhi,15481,Air India,Cochin
+Kolkata,5515,SpiceJet,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,4959,GoAir,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,6094,Air India,Cochin
+Kolkata,4409,Air Asia,Banglore
+Delhi,9794,Multiple carriers,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,6442,IndiGo,Cochin
+Banglore,4878,Vistara,Delhi
+Kolkata,12446,Jet Airways,Banglore
+Delhi,16704,Jet Airways,Cochin
+Banglore,9134,Jet Airways,New Delhi
+Kolkata,8586,Jet Airways,Banglore
+Banglore,7229,Jet Airways,Delhi
+Banglore,6144,Jet Airways,Delhi
+Banglore,6961,Air India,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Chennai,3597,IndiGo,Kolkata
+Banglore,7139,SpiceJet,New Delhi
+Mumbai,25139,Air India,Hyderabad
+Delhi,10368,Jet Airways,Cochin
+Delhi,5117,Air India,Cochin
+Delhi,9211,Multiple carriers,Cochin
+Kolkata,4174,SpiceJet,Banglore
+Delhi,10786,Multiple carriers,Cochin
+Banglore,9134,Jet Airways,New Delhi
+Delhi,13376,Jet Airways,Cochin
+Banglore,6955,Air India,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,3807,Air Asia,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,12373,Jet Airways,Cochin
+Banglore,4991,SpiceJet,Delhi
+Delhi,6745,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,6540,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,15554,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,7438,Jet Airways,Cochin
+Banglore,6181,Air Asia,Delhi
+Delhi,9424,Multiple carriers,Cochin
+Banglore,12725,Air India,New Delhi
+Banglore,6046,Air India,New Delhi
+Banglore,3971,SpiceJet,Delhi
+Kolkata,12692,Jet Airways,Banglore
+Delhi,7451,IndiGo,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Kolkata,10703,Jet Airways,Banglore
+Banglore,13817,Jet Airways,New Delhi
+Banglore,27210,Jet Airways,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Banglore,10246,Air India,New Delhi
+Kolkata,4804,IndiGo,Banglore
+Kolkata,6810,Air Asia,Banglore
+Banglore,5198,Jet Airways,Delhi
+Banglore,5613,Vistara,Delhi
+Mumbai,4784,IndiGo,Hyderabad
+Delhi,5406,Jet Airways,Cochin
+Banglore,5228,Air India,Delhi
+Delhi,12898,Jet Airways,Cochin
+Chennai,4667,Air India,Kolkata
+Kolkata,14781,Jet Airways,Banglore
+Banglore,5403,Vistara,Delhi
+Kolkata,9899,Jet Airways,Banglore
+Delhi,13029,Jet Airways,Cochin
+Kolkata,9187,Vistara,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,8665,Air India,Cochin
+Delhi,14871,IndiGo,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Chennai,4667,Air India,Kolkata
+Kolkata,4226,IndiGo,Banglore
+Banglore,7591,Air India,New Delhi
+Banglore,19225,Jet Airways,New Delhi
+Delhi,12898,Jet Airways,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,12835,Air India,Banglore
+Banglore,52229,Jet Airways Business,New Delhi
+Delhi,14533,Multiple carriers,Cochin
+Banglore,4668,Vistara,Delhi
+Delhi,11822,Jet Airways,Cochin
+Delhi,6017,Jet Airways,Cochin
+Delhi,14714,Jet Airways,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Banglore,3383,Air Asia,Delhi
+Kolkata,11642,Air India,Banglore
+Banglore,5403,Vistara,Delhi
+Delhi,14221,Air India,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,7888,Multiple carriers,Cochin
+Delhi,8236,Air India,Cochin
+Delhi,12961,Air India,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,5279,IndiGo,Banglore
+Banglore,3419,GoAir,Delhi
+Delhi,13292,Jet Airways,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Chennai,3597,IndiGo,Kolkata
+Delhi,15554,Jet Airways,Cochin
+Delhi,6027,IndiGo,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Delhi,13376,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,5842,GoAir,Cochin
+Chennai,4326,IndiGo,Kolkata
+Delhi,8937,Multiple carriers,Cochin
+Chennai,3670,Air India,Kolkata
+Banglore,4823,IndiGo,Delhi
+Mumbai,2071,Jet Airways,Hyderabad
+Delhi,6093,Multiple carriers,Cochin
+Kolkata,11682,Vistara,Banglore
+Banglore,7774,IndiGo,New Delhi
+Kolkata,13067,Jet Airways,Banglore
+Delhi,7514,IndiGo,Cochin
+Delhi,6838,Multiple carriers,Cochin
+Chennai,3858,IndiGo,Kolkata
+Delhi,6795,Multiple carriers,Cochin
+Delhi,16263,Jet Airways,Cochin
+Kolkata,8576,Air India,Banglore
+Banglore,5228,Air India,Delhi
+Delhi,16704,Jet Airways,Cochin
+Kolkata,8872,IndiGo,Banglore
+Banglore,3898,GoAir,Delhi
+Chennai,3332,SpiceJet,Kolkata
+Kolkata,5608,Jet Airways,Banglore
+Kolkata,13941,Jet Airways,Banglore
+Delhi,9100,Multiple carriers,Cochin
+Banglore,4878,Vistara,Delhi
+Delhi,6416,IndiGo,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Delhi,10976,Jet Airways,Cochin
+Kolkata,10031,Jet Airways,Banglore
+Kolkata,4462,IndiGo,Banglore
+Delhi,5073,IndiGo,Cochin
+Chennai,4326,IndiGo,Kolkata
+Delhi,10161,Multiple carriers Premium economy,Cochin
+Mumbai,3175,IndiGo,Hyderabad
+Kolkata,12312,Vistara,Banglore
+Delhi,12604,Jet Airways,Cochin
+Delhi,10877,Multiple carriers,Cochin
+Kolkata,4226,IndiGo,Banglore
+Delhi,5406,Jet Airways,Cochin
+Delhi,8618,IndiGo,Cochin
+Kolkata,4174,IndiGo,Banglore
+Delhi,10651,GoAir,Cochin
+Delhi,5963,Jet Airways,Cochin
+Delhi,10368,Jet Airways,Cochin
+Mumbai,7681,IndiGo,Hyderabad
+Delhi,7485,Multiple carriers,Cochin
+Banglore,4544,Jet Airways,Delhi
+Kolkata,4649,SpiceJet,Banglore
+Chennai,11982,Vistara,Kolkata
+Mumbai,4995,Jet Airways,Hyderabad
+Kolkata,5069,IndiGo,Banglore
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,3873,SpiceJet,Banglore
+Delhi,8907,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,13292,Jet Airways,Cochin
+Delhi,14441,Jet Airways,Cochin
+Mumbai,4050,Jet Airways,Hyderabad
+Banglore,6144,IndiGo,New Delhi
+Delhi,14871,IndiGo,Cochin
+Banglore,4483,Air Asia,Delhi
+Delhi,6979,IndiGo,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,7048,IndiGo,Cochin
+Banglore,3573,SpiceJet,Delhi
+Delhi,5054,IndiGo,Cochin
+Delhi,8582,Air India,Cochin
+Delhi,8759,Air Asia,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,8879,Air India,Cochin
+Kolkata,10031,Jet Airways,Banglore
+Delhi,10368,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,14871,IndiGo,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,10791,Multiple carriers,Cochin
+Mumbai,2753,SpiceJet,Hyderabad
+Banglore,4423,IndiGo,Delhi
+Kolkata,4409,Air Asia,Banglore
+Kolkata,6117,Air India,Banglore
+Delhi,15129,Jet Airways,Cochin
+Kolkata,9345,Vistara,Banglore
+Kolkata,8085,Vistara,Banglore
+Delhi,15554,Jet Airways,Cochin
+Banglore,3573,SpiceJet,Delhi
+Delhi,17073,Multiple carriers,Cochin
+Delhi,6795,Multiple carriers,Cochin
+Banglore,5403,Vistara,New Delhi
+Chennai,3540,IndiGo,Kolkata
+Delhi,6216,Vistara,Cochin
+Banglore,3359,Jet Airways,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,6961,Air India,Delhi
+Kolkata,4107,Air Asia,Banglore
+Delhi,13069,Multiple carriers,Cochin
+Delhi,13357,Jet Airways,Cochin
+Delhi,6938,IndiGo,Cochin
+Delhi,13292,Jet Airways,Cochin
+Banglore,26743,Air India,New Delhi
+Delhi,13568,Multiple carriers,Cochin
+Delhi,15353,Multiple carriers,Cochin
+Chennai,3597,IndiGo,Kolkata
+Kolkata,10031,Jet Airways,Banglore
+Kolkata,14687,Air India,Banglore
+Banglore,7229,Jet Airways,Delhi
+Delhi,10188,GoAir,Cochin
+Banglore,7398,Vistara,New Delhi
+Delhi,16704,Jet Airways,Cochin
+Banglore,8153,IndiGo,New Delhi
+Banglore,7229,Jet Airways,Delhi
+Delhi,6943,Multiple carriers,Cochin
+Delhi,8937,Multiple carriers,Cochin
+Delhi,9400,Air India,Cochin
+Kolkata,13152,Vistara,Banglore
+Banglore,3419,IndiGo,Delhi
+Kolkata,7927,Vistara,Banglore
+Banglore,9796,Air India,New Delhi
+Banglore,8028,Vistara,New Delhi
+Delhi,10759,Multiple carriers,Cochin
+Delhi,10197,Multiple carriers,Cochin
+Banglore,5228,Air India,Delhi
+Delhi,9275,Multiple carriers,Cochin
+Chennai,5277,IndiGo,Kolkata
+Delhi,13848,Jet Airways,Cochin
+Delhi,6412,IndiGo,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Banglore,4668,Vistara,Delhi
+Banglore,3419,IndiGo,Delhi
+Banglore,3943,IndiGo,Delhi
+Kolkata,6528,Air India,Banglore
+Banglore,7229,Jet Airways,Delhi
+Delhi,13542,Multiple carriers,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Banglore,8016,Jet Airways,Delhi
+Delhi,13029,Jet Airways,Cochin
+Delhi,15129,Jet Airways,Cochin
+Delhi,10368,Jet Airways,Cochin
+Delhi,8666,Air India,Cochin
+Delhi,15554,Jet Airways,Cochin
+Banglore,26890,Jet Airways,New Delhi
+Kolkata,13067,Jet Airways,Banglore
+Banglore,4544,Jet Airways,Delhi
+Kolkata,8452,Vistara,Banglore
+Delhi,7268,Multiple carriers,Cochin
+Delhi,9627,Multiple carriers,Cochin
+Delhi,9103,Multiple carriers,Cochin
+Delhi,11142,Multiple carriers,Cochin
+Kolkata,4148,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Mumbai,12475,IndiGo,Hyderabad
+Delhi,15554,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,6961,Air India,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Mumbai,3625,Air India,Hyderabad
+Delhi,13378,Multiple carriers,Cochin
+Delhi,13882,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,14687,Air India,Banglore
+Delhi,6451,Air Asia,Cochin
+Banglore,4878,Vistara,Delhi
+Delhi,8542,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,6711,IndiGo,Banglore
+Delhi,16108,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,15422,Air India,Banglore
+Banglore,5694,IndiGo,New Delhi
+Kolkata,12681,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Banglore,6144,IndiGo,New Delhi
+Delhi,6015,IndiGo,Cochin
+Delhi,7155,Multiple carriers,Cochin
+Kolkata,12692,Jet Airways,Banglore
+Delhi,8277,Air India,Cochin
+Delhi,9347,Air India,Cochin
+Delhi,4939,Air India,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7280,Jet Airways,New Delhi
+Delhi,7618,Multiple carriers,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Kolkata,11467,Jet Airways,Banglore
+Delhi,6270,Multiple carriers,Cochin
+Delhi,17057,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,4760,SpiceJet,Cochin
+Kolkata,3815,SpiceJet,Banglore
+Kolkata,4174,SpiceJet,Banglore
+Kolkata,12692,Jet Airways,Banglore
+Kolkata,15532,Air India,Banglore
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,12898,Jet Airways,Cochin
+Delhi,9794,Multiple carriers,Cochin
+Banglore,5228,Air India,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Kolkata,15149,Jet Airways,Banglore
+Kolkata,4205,IndiGo,Banglore
+Delhi,15147,Multiple carriers,Cochin
+Banglore,13712,Jet Airways,New Delhi
+Delhi,12415,Air India,Cochin
+Kolkata,5192,Air Asia,Banglore
+Kolkata,5162,Air Asia,Banglore
+Delhi,9027,IndiGo,Cochin
+Kolkata,11134,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,12890,Vistara,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,12121,Jet Airways,Banglore
+Delhi,12373,Jet Airways,Cochin
+Banglore,10972,Air India,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,6442,IndiGo,Cochin
+Banglore,5403,Vistara,Delhi
+Delhi,5703,IndiGo,Cochin
+Delhi,9871,Multiple carriers,Cochin
+Kolkata,4174,IndiGo,Banglore
+Delhi,11972,Air India,Cochin
+Kolkata,4174,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Kolkata,4508,Air Asia,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,16775,Multiple carriers,Cochin
+Delhi,7198,Multiple carriers,Cochin
+Delhi,13014,Jet Airways,Cochin
+Kolkata,10991,Air India,Banglore
+Chennai,3687,Vistara,Kolkata
+Kolkata,5530,Air Asia,Banglore
+Kolkata,3815,SpiceJet,Banglore
+Kolkata,6535,Air India,Banglore
+Delhi,17234,Jet Airways,Cochin
+Delhi,19907,Jet Airways,Cochin
+Delhi,5022,Air India,Cochin
+Delhi,6305,Multiple carriers,Cochin
+Delhi,8728,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Mumbai,3175,IndiGo,Hyderabad
+Banglore,7229,Jet Airways,New Delhi
+Delhi,8620,Multiple carriers,Cochin
+Banglore,10657,Air India,New Delhi
+Banglore,7832,Jet Airways,New Delhi
+Delhi,11150,Jet Airways,Cochin
+Banglore,25735,Jet Airways,New Delhi
+Delhi,16263,Jet Airways,Cochin
+Delhi,5797,Multiple carriers,Cochin
+Delhi,14237,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,12898,Jet Airways,Cochin
+Banglore,3419,IndiGo,Delhi
+Banglore,8033,IndiGo,New Delhi
+Banglore,27992,Jet Airways,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,11600,IndiGo,Cochin
+Chennai,5277,IndiGo,Kolkata
+Delhi,10262,Jet Airways,Cochin
+Banglore,6144,IndiGo,New Delhi
+Delhi,12898,Jet Airways,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Delhi,12373,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,10697,Air India,Banglore
+Banglore,26890,Jet Airways,New Delhi
+Mumbai,2175,SpiceJet,Hyderabad
+Delhi,9476,IndiGo,Cochin
+Mumbai,3100,Air India,Hyderabad
+Delhi,10368,Jet Airways,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,3841,SpiceJet,Banglore
+Delhi,10493,Air India,Cochin
+Banglore,5126,SpiceJet,New Delhi
+Banglore,3943,IndiGo,Delhi
+Delhi,11552,Air India,Cochin
+Delhi,7934,Air India,Cochin
+Mumbai,6092,Air India,Hyderabad
+Delhi,10112,IndiGo,Cochin
+Chennai,6627,Vistara,Kolkata
+Delhi,11507,Jet Airways,Cochin
+Banglore,26890,Jet Airways,New Delhi
+Banglore,13817,Jet Airways,New Delhi
+Kolkata,13364,Jet Airways,Banglore
+Kolkata,9187,Vistara,Banglore
+Chennai,5277,IndiGo,Kolkata
+Banglore,13492,Air India,New Delhi
+Kolkata,5162,Air Asia,Banglore
+Delhi,5897,GoAir,Cochin
+Kolkata,5510,Air India,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Delhi,7485,Multiple carriers,Cochin
+Chennai,4667,Air India,Kolkata
+Kolkata,14151,Jet Airways,Banglore
+Delhi,7048,IndiGo,Cochin
+Delhi,12557,Jet Airways,Cochin
+Delhi,15965,Multiple carriers,Cochin
+Banglore,11791,Air India,New Delhi
+Delhi,8291,Multiple carriers,Cochin
+Banglore,4990,IndiGo,Delhi
+Kolkata,9135,Vistara,Banglore
+Kolkata,4409,Air Asia,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,10407,Multiple carriers,Cochin
+Delhi,9315,Multiple carriers,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,9264,IndiGo,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Delhi,6442,IndiGo,Cochin
+Delhi,15078,Multiple carriers,Cochin
+Kolkata,6218,IndiGo,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,13677,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,4812,SpiceJet,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,4462,IndiGo,Banglore
+Delhi,10231,Air India,Cochin
+Banglore,6383,Air India,New Delhi
+Delhi,11989,Air India,Cochin
+Banglore,7303,IndiGo,New Delhi
+Banglore,7229,Jet Airways,Delhi
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,7408,Multiple carriers,Cochin
+Kolkata,14960,Air India,Banglore
+Banglore,4482,Air Asia,New Delhi
+Delhi,6442,IndiGo,Cochin
+Banglore,6144,Jet Airways,Delhi
+Delhi,15129,Jet Airways,Cochin
+Delhi,10231,Air India,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,4823,IndiGo,Delhi
+Delhi,12898,Jet Airways,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,14483,Air India,Cochin
+Mumbai,2228,Jet Airways,Hyderabad
+Delhi,8018,Multiple carriers,Cochin
+Delhi,15136,Multiple carriers,Cochin
+Delhi,5583,SpiceJet,Cochin
+Delhi,13381,Air India,Cochin
+Banglore,7932,Air India,New Delhi
+Kolkata,7757,Jet Airways,Banglore
+Delhi,13029,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,10216,Air India,New Delhi
+Mumbai,3100,Air India,Hyderabad
+Delhi,8245,Air India,Cochin
+Banglore,14594,Air India,New Delhi
+Delhi,14237,Jet Airways,Cochin
+Kolkata,13164,Air India,Banglore
+Delhi,14924,Jet Airways,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Kolkata,9555,Vistara,Banglore
+Delhi,7155,Multiple carriers,Cochin
+Delhi,12192,Multiple carriers,Cochin
+Delhi,7353,Air Asia,Cochin
+Delhi,5054,IndiGo,Cochin
+Delhi,18485,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,6144,Jet Airways,Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,12327,Multiple carriers,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Delhi,12373,Jet Airways,Cochin
+Delhi,10231,Air India,Cochin
+Delhi,7318,IndiGo,Cochin
+Banglore,16736,Jet Airways,New Delhi
+Delhi,6195,IndiGo,Cochin
+Mumbai,2753,SpiceJet,Hyderabad
+Chennai,3807,SpiceJet,Kolkata
+Delhi,20064,Jet Airways,Cochin
+Delhi,5406,IndiGo,Cochin
+Delhi,10441,Air India,Cochin
+Kolkata,8066,Jet Airways,Banglore
+Banglore,6961,Air India,Delhi
+Delhi,5586,Vistara,Cochin
+Delhi,7384,Air India,Cochin
+Banglore,20800,Jet Airways,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Banglore,5198,Jet Airways,Delhi
+Chennai,3807,SpiceJet,Kolkata
+Delhi,13838,Multiple carriers,Cochin
+Delhi,11185,Air India,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,4384,Air Asia,Banglore
+Delhi,12819,Jet Airways,Cochin
+Kolkata,7757,Jet Airways,Banglore
+Delhi,7174,Air India,Cochin
+Delhi,6674,IndiGo,Cochin
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,13014,Jet Airways,Cochin
+Mumbai,3175,IndiGo,Hyderabad
+Kolkata,6565,IndiGo,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Chennai,3687,Vistara,Kolkata
+Mumbai,3210,Jet Airways,Hyderabad
+Kolkata,4778,IndiGo,Banglore
+Delhi,10877,Multiple carriers,Cochin
+Kolkata,9187,Vistara,Banglore
+Banglore,6850,Air India,New Delhi
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,13227,Air India,Banglore
+Banglore,4668,Vistara,Delhi
+Kolkata,14178,Jet Airways,Banglore
+Kolkata,8066,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Delhi,11200,Multiple carriers,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,13044,Jet Airways,Banglore
+Delhi,8099,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,18275,Multiple carriers,Cochin
+Delhi,8475,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,16389,Jet Airways,Cochin
+Banglore,5228,Air India,Delhi
+Banglore,5092,Air India,New Delhi
+Banglore,4777,IndiGo,New Delhi
+Banglore,3383,Air Asia,New Delhi
+Kolkata,8452,Vistara,Banglore
+Banglore,3943,IndiGo,Delhi
+Mumbai,3100,Air India,Hyderabad
+Delhi,14871,IndiGo,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,11789,Multiple carriers,Cochin
+Delhi,10529,Multiple carriers,Cochin
+Banglore,5615,Air Asia,New Delhi
+Kolkata,4649,SpiceJet,Banglore
+Kolkata,12723,Air India,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,6216,Vistara,Cochin
+Kolkata,4148,IndiGo,Banglore
+Delhi,5647,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,6818,IndiGo,Cochin
+Delhi,13643,Air India,Cochin
+Delhi,6358,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,6460,SpiceJet,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,13941,Jet Airways,Banglore
+Delhi,5963,Jet Airways,Cochin
+Delhi,13014,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Banglore,4423,IndiGo,Delhi
+Delhi,21219,Jet Airways,Cochin
+Delhi,7503,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,6197,Multiple carriers,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Delhi,9100,Multiple carriers,Cochin
+Mumbai,4050,Jet Airways,Hyderabad
+Delhi,7723,Multiple carriers,Cochin
+Delhi,15129,Jet Airways,Cochin
+Delhi,12373,Jet Airways,Cochin
+Banglore,4591,IndiGo,Delhi
+Chennai,6300,SpiceJet,Kolkata
+Banglore,5176,Air India,New Delhi
+Delhi,12717,Multiple carriers,Cochin
+Chennai,4405,Air India,Kolkata
+Delhi,6749,SpiceJet,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Delhi,16289,Jet Airways,Cochin
+Chennai,6297,IndiGo,Kolkata
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,14388,Jet Airways,Banglore
+Banglore,7229,Jet Airways,Delhi
+Kolkata,9806,IndiGo,Banglore
+Delhi,6195,IndiGo,Cochin
+Kolkata,13044,Jet Airways,Banglore
+Delhi,13882,Jet Airways,Cochin
+Banglore,8147,Jet Airways,New Delhi
+Delhi,8052,Air India,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,6704,IndiGo,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,4462,IndiGo,Banglore
+Delhi,8367,Jet Airways,Cochin
+Delhi,13376,Jet Airways,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Kolkata,5224,IndiGo,Banglore
+Delhi,13542,Multiple carriers,Cochin
+Banglore,3419,GoAir,Delhi
+Delhi,10444,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,4957,SpiceJet,Cochin
+Delhi,15554,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,5601,IndiGo,Cochin
+Delhi,7787,Multiple carriers,Cochin
+Banglore,5092,Air India,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,23583,Multiple carriers,Cochin
+Kolkata,10676,Air India,Banglore
+Kolkata,10156,SpiceJet,Banglore
+Delhi,8627,Air Asia,Cochin
+Kolkata,4409,Air Asia,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Delhi,13538,Air India,Cochin
+Kolkata,9416,Air India,Banglore
+Banglore,7229,Jet Airways,Delhi
+Kolkata,10203,Air India,Banglore
+Delhi,6778,IndiGo,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Kolkata,10991,Air India,Banglore
+Banglore,4668,Vistara,Delhi
+Delhi,5726,SpiceJet,Cochin
+Kolkata,14960,Air India,Banglore
+Delhi,7480,Air India,Cochin
+Kolkata,4107,Air Asia,Banglore
+Kolkata,11467,Jet Airways,Banglore
+Delhi,5796,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,11543,Air India,Cochin
+Delhi,5298,IndiGo,Cochin
+Delhi,6451,Air Asia,Cochin
+Kolkata,6245,Air India,Banglore
+Mumbai,2071,Jet Airways,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Delhi,7005,Multiple carriers,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Kolkata,10203,Air India,Banglore
+Delhi,6938,IndiGo,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Delhi,9779,Multiple carriers,Cochin
+Chennai,4667,Air India,Kolkata
+Banglore,4544,Jet Airways,Delhi
+Delhi,16079,Jet Airways,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Delhi,15554,Jet Airways,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Banglore,6121,Air India,Delhi
+Delhi,8075,IndiGo,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Banglore,3919,SpiceJet,Delhi
+Kolkata,14231,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,8067,Air India,Cochin
+Kolkata,8452,Vistara,Banglore
+Banglore,15025,Jet Airways,New Delhi
+Banglore,26890,Jet Airways,New Delhi
+Delhi,15103,Jet Airways,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,12898,Jet Airways,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,11622,Multiple carriers,Cochin
+Delhi,13538,Air India,Cochin
+Delhi,13014,Jet Airways,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,13542,Multiple carriers,Cochin
+Delhi,6558,IndiGo,Cochin
+Kolkata,5192,Air Asia,Banglore
+Banglore,4878,Vistara,Delhi
+Delhi,12898,Jet Airways,Cochin
+Delhi,7384,Air India,Cochin
+Banglore,3898,GoAir,Delhi
+Banglore,3383,Air Asia,Delhi
+Delhi,6093,IndiGo,Cochin
+Delhi,12192,Multiple carriers,Cochin
+Delhi,6795,Multiple carriers,Cochin
+Banglore,11455,Jet Airways,New Delhi
+Chennai,3540,IndiGo,Kolkata
+Delhi,15898,Multiple carriers,Cochin
+Delhi,9718,Multiple carriers,Cochin
+Kolkata,7831,GoAir,Banglore
+Delhi,6416,IndiGo,Cochin
+Chennai,3739,Vistara,Kolkata
+Kolkata,8085,Vistara,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,13376,Jet Airways,Cochin
+Kolkata,8452,Vistara,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,4851,Vistara,Cochin
+Delhi,6795,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,10577,Jet Airways,Cochin
+Delhi,12032,Jet Airways,Cochin
+Delhi,9330,Air Asia,Cochin
+Kolkata,8977,Vistara,Banglore
+Delhi,7005,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,12192,Multiple carriers,Cochin
+Banglore,4441,Air India,New Delhi
+Delhi,7575,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Chennai,3597,SpiceJet,Kolkata
+Kolkata,10413,Air India,Banglore
+Banglore,8016,Jet Airways,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,6069,IndiGo,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Mumbai,3100,Air India,Hyderabad
+Kolkata,14781,Jet Airways,Banglore
+Delhi,12898,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,4174,SpiceJet,Banglore
+Banglore,4591,IndiGo,Delhi
+Kolkata,9663,Jet Airways,Banglore
+Delhi,8266,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,6094,Air India,Cochin
+Kolkata,14178,Jet Airways,Banglore
+Delhi,13376,Jet Airways,Cochin
+Mumbai,2575,Air India,Hyderabad
+Mumbai,12395,Vistara,Hyderabad
+Delhi,10351,IndiGo,Cochin
+Kolkata,5192,Air Asia,Banglore
+Delhi,7670,Multiple carriers,Cochin
+Banglore,11161,Air India,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,4775,IndiGo,Banglore
+Delhi,12865,Air India,Cochin
+Mumbai,5462,Air India,Hyderabad
+Delhi,8382,SpiceJet,Cochin
+Banglore,4544,Jet Airways,Delhi
+Banglore,4544,Jet Airways,Delhi
+Kolkata,14781,Jet Airways,Banglore
+Delhi,5158,SpiceJet,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,18804,Jet Airways,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Kolkata,6565,IndiGo,Banglore
+Delhi,12373,Jet Airways,Cochin
+Banglore,4441,Air India,New Delhi
+Chennai,3597,SpiceJet,Kolkata
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,10660,Air India,Cochin
+Banglore,4544,Jet Airways,Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,14214,Air India,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Delhi,23533,Multiple carriers,Cochin
+Delhi,14053,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,8361,Air India,Cochin
+Delhi,10493,Air India,Cochin
+Delhi,17057,Multiple carriers,Cochin
+Delhi,12392,Air India,Cochin
+Delhi,5883,IndiGo,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,16079,Jet Airways,Cochin
+Delhi,10678,Multiple carriers,Cochin
+Banglore,20999,Air India,New Delhi
+Banglore,6575,IndiGo,New Delhi
+Delhi,15129,Jet Airways,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,11654,Air India,New Delhi
+Kolkata,5069,IndiGo,Banglore
+Banglore,5176,Air India,Delhi
+Delhi,13292,Jet Airways,Cochin
+Delhi,6386,IndiGo,Cochin
+Delhi,15129,Jet Airways,Cochin
+Kolkata,4435,Air India,Banglore
+Banglore,4591,IndiGo,Delhi
+Banglore,7832,Jet Airways,New Delhi
+Kolkata,4174,IndiGo,Banglore
+Delhi,6148,Multiple carriers,Cochin
+Delhi,9149,Multiple carriers,Cochin
+Delhi,6128,Multiple carriers,Cochin
+Delhi,6412,IndiGo,Cochin
+Delhi,8073,Multiple carriers,Cochin
+Delhi,4256,Jet Airways,Cochin
+Kolkata,14634,Air India,Banglore
+Delhi,14067,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,4911,SpiceJet,Banglore
+Delhi,6412,IndiGo,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Chennai,3858,IndiGo,Kolkata
+Kolkata,9941,Air India,Banglore
+Banglore,7229,Jet Airways,Delhi
+Banglore,8352,GoAir,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Delhi,6795,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,6587,Air India,Cochin
+Delhi,4106,GoAir,Cochin
+Kolkata,5510,Air India,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,13029,Jet Airways,Cochin
+Delhi,6582,IndiGo,Cochin
+Delhi,5797,Multiple carriers,Cochin
+Kolkata,12692,Jet Airways,Banglore
+Chennai,3332,SpiceJet,Kolkata
+Kolkata,10151,Air India,Banglore
+Delhi,5046,IndiGo,Cochin
+Delhi,8907,Air India,Cochin
+Banglore,5228,Air India,Delhi
+Delhi,13753,IndiGo,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,5224,IndiGo,Banglore
+Banglore,3702,Jet Airways,Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Banglore,3383,Air Asia,Delhi
+Banglore,5228,Air India,Delhi
+Delhi,5054,IndiGo,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Delhi,7408,Multiple carriers,Cochin
+Kolkata,5224,IndiGo,Banglore
+Banglore,9694,IndiGo,New Delhi
+Delhi,7318,IndiGo,Cochin
+Delhi,5054,IndiGo,Cochin
+Banglore,4030,Jet Airways,Delhi
+Banglore,16736,Jet Airways,New Delhi
+Mumbai,2050,Air India,Hyderabad
+Mumbai,9977,Air India,Hyderabad
+Delhi,10368,Jet Airways,Cochin
+Delhi,6755,IndiGo,Cochin
+Banglore,3502,Jet Airways,Delhi
+Banglore,6961,Air India,Delhi
+Banglore,4544,Jet Airways,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Mumbai,24115,Jet Airways,Hyderabad
+Kolkata,9502,Vistara,Banglore
+Mumbai,3100,Air India,Hyderabad
+Banglore,4319,SpiceJet,Delhi
+Mumbai,2227,IndiGo,Hyderabad
+Kolkata,5831,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,5458,IndiGo,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,14571,Jet Airways,Banglore
+Banglore,3919,SpiceJet,Delhi
+Delhi,6916,Multiple carriers,Cochin
+Delhi,6960,Jet Airways,Cochin
+Banglore,16757,Jet Airways,New Delhi
+Delhi,14871,IndiGo,Cochin
+Delhi,5054,IndiGo,Cochin
+Delhi,12488,Air India,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,14483,Air India,Cochin
+Delhi,11989,Air India,Cochin
+Delhi,16079,Jet Airways,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Delhi,6818,IndiGo,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Delhi,12927,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,5406,Jet Airways,Cochin
+Delhi,7318,IndiGo,Cochin
+Chennai,3384,IndiGo,Kolkata
+Delhi,11410,Air Asia,Cochin
+Banglore,9134,Jet Airways,New Delhi
+Banglore,7832,Jet Airways,New Delhi
+Banglore,14815,Jet Airways,New Delhi
+Banglore,4591,IndiGo,Delhi
+Delhi,12373,Jet Airways,Cochin
+Banglore,4284,Air Asia,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Delhi,16289,Jet Airways,Cochin
+Delhi,9165,IndiGo,Cochin
+Banglore,8016,Jet Airways,Delhi
+Kolkata,5192,Air Asia,Banglore
+Kolkata,14939,Jet Airways,Banglore
+Banglore,25735,Jet Airways,New Delhi
+Delhi,14502,Multiple carriers,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Delhi,15077,Multiple carriers,Cochin
+Delhi,12192,Multiple carriers,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Chennai,3850,IndiGo,Kolkata
+Mumbai,3175,IndiGo,Hyderabad
+Banglore,7229,Jet Airways,Delhi
+Delhi,16079,Jet Airways,Cochin
+Mumbai,4392,IndiGo,Hyderabad
+Banglore,54826,Jet Airways,New Delhi
+Delhi,10368,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Kolkata,14960,Air India,Banglore
+Delhi,6442,IndiGo,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Delhi,18804,Jet Airways,Cochin
+Delhi,6111,Vistara,Cochin
+Delhi,6015,IndiGo,Cochin
+Banglore,6121,Air India,Delhi
+Kolkata,6287,Jet Airways,Banglore
+Banglore,7229,Jet Airways,Delhi
+Delhi,6442,IndiGo,Cochin
+Banglore,4544,Jet Airways,Delhi
+Kolkata,11542,Air India,Banglore
+Delhi,16079,Jet Airways,Cochin
+Delhi,6076,Multiple carriers,Cochin
+Kolkata,10408,Air India,Banglore
+Delhi,8446,Air India,Cochin
+Banglore,13663,GoAir,New Delhi
+Delhi,10671,Air India,Cochin
+Banglore,3383,Air Asia,Delhi
+Delhi,9021,Multiple carriers,Cochin
+Delhi,14533,Multiple carriers,Cochin
+Delhi,11992,Jet Airways,Cochin
+Chennai,3597,IndiGo,Kolkata
+Banglore,4077,IndiGo,Delhi
+Delhi,9646,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,6104,IndiGo,Cochin
+Delhi,16022,Jet Airways,Cochin
+Banglore,10562,Jet Airways,New Delhi
+Delhi,10945,Air India,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Mumbai,1840,Jet Airways,Hyderabad
+Delhi,9585,IndiGo,Cochin
+Mumbai,3210,Jet Airways,Hyderabad
+Delhi,6147,IndiGo,Cochin
+Kolkata,7341,Jet Airways,Banglore
+Delhi,8372,Air India,Cochin
+Delhi,10877,Multiple carriers,Cochin
+Delhi,10441,Air India,Cochin
+Delhi,13611,IndiGo,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Delhi,5963,Jet Airways,Cochin
+Chennai,3597,IndiGo,Kolkata
+Kolkata,8529,Jet Airways,Banglore
+Delhi,10678,Multiple carriers,Cochin
+Delhi,8285,IndiGo,Cochin
+Delhi,18371,Jet Airways,Cochin
+Kolkata,12692,Jet Airways,Banglore
+Banglore,4423,IndiGo,Delhi
+Banglore,7229,Jet Airways,Delhi
+Banglore,6144,IndiGo,New Delhi
+Delhi,10919,Jet Airways,Cochin
+Kolkata,4148,IndiGo,Banglore
+Banglore,3873,SpiceJet,New Delhi
+Delhi,11702,Jet Airways,Cochin
+Delhi,14871,IndiGo,Cochin
+Banglore,11234,Air India,New Delhi
+Delhi,6938,IndiGo,Cochin
+Delhi,6093,IndiGo,Cochin
+Banglore,3943,IndiGo,Delhi
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,15129,Jet Airways,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Kolkata,8610,Vistara,Banglore
+Kolkata,13067,Jet Airways,Banglore
+Banglore,4991,SpiceJet,Delhi
+Kolkata,4649,SpiceJet,Banglore
+Chennai,3597,SpiceJet,Kolkata
+Delhi,12898,Jet Airways,Cochin
+Delhi,9296,Jet Airways,Cochin
+Banglore,8855,IndiGo,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,9001,Multiple carriers,Cochin
+Delhi,7670,Multiple carriers,Cochin
+Delhi,7530,Multiple carriers,Cochin
+Kolkata,8443,IndiGo,Banglore
+Delhi,5351,SpiceJet,Cochin
+Delhi,6688,Vistara,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Banglore,7664,Air India,New Delhi
+Kolkata,4775,IndiGo,Banglore
+Kolkata,3514,GoAir,Banglore
+Delhi,13376,Jet Airways,Cochin
+Delhi,14300,Jet Airways,Cochin
+Delhi,7480,Air India,Cochin
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,7452,Air Asia,Cochin
+Kolkata,4409,Air Asia,Banglore
+Kolkata,4647,Air India,Banglore
+Chennai,3332,SpiceJet,Kolkata
+Delhi,6902,Air India,Cochin
+Kolkata,6857,Air Asia,Banglore
+Delhi,12373,Jet Airways,Cochin
+Delhi,11789,Multiple carriers,Cochin
+Delhi,13039,Air India,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Kolkata,9345,Vistara,Banglore
+Mumbai,1965,SpiceJet,Hyderabad
+Delhi,6093,IndiGo,Cochin
+Kolkata,11841,Jet Airways,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Delhi,5073,IndiGo,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,9194,Air India,Cochin
+Delhi,11789,Multiple carriers,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,15894,Air India,Banglore
+Banglore,3419,IndiGo,Delhi
+Delhi,10368,Jet Airways,Cochin
+Delhi,6027,IndiGo,Cochin
+Delhi,7480,Air India,Cochin
+Kolkata,7189,SpiceJet,Banglore
+Banglore,7276,Air India,New Delhi
+Delhi,15764,Jet Airways,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,7888,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,15318,Jet Airways,Cochin
+Kolkata,5608,Jet Airways,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Delhi,9417,Air India,Cochin
+Delhi,17057,Multiple carriers,Cochin
+Delhi,12537,Multiple carriers,Cochin
+Delhi,10651,Air India,Cochin
+Delhi,6741,Vistara,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,13381,Air India,Cochin
+Banglore,4423,IndiGo,Delhi
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,12719,Jet Airways,Cochin
+Delhi,5054,IndiGo,Cochin
+Delhi,7480,Air India,Cochin
+Banglore,6961,Air India,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Banglore,3943,IndiGo,Delhi
+Banglore,7229,Jet Airways,Delhi
+Banglore,4319,SpiceJet,Delhi
+Banglore,4423,IndiGo,Delhi
+Delhi,16079,Jet Airways,Cochin
+Banglore,7754,Jet Airways,Delhi
+Delhi,10467,Air India,Cochin
+Delhi,14714,Jet Airways,Cochin
+Kolkata,7452,Air India,Banglore
+Delhi,13276,Air India,Cochin
+Banglore,31783,Air India,New Delhi
+Chennai,4667,Air India,Kolkata
+Banglore,7229,Jet Airways,Delhi
+Delhi,14237,Jet Airways,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Delhi,13882,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,4483,Air Asia,Delhi
+Banglore,6961,Air India,Delhi
+Kolkata,9663,Jet Airways,Banglore
+Delhi,16704,Jet Airways,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Chennai,3807,SpiceJet,Kolkata
+Delhi,6442,IndiGo,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Delhi,6442,IndiGo,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,13555,Jet Airways,New Delhi
+Delhi,5135,GoAir,Cochin
+Banglore,3383,Air Asia,Delhi
+Delhi,5842,GoAir,Cochin
+Delhi,16704,Jet Airways,Cochin
+Kolkata,8366,Air India,Banglore
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,3873,SpiceJet,Banglore
+Banglore,27992,Jet Airways,New Delhi
+Delhi,10678,Multiple carriers,Cochin
+Banglore,6824,Air India,New Delhi
+Delhi,9443,Air India,Cochin
+Delhi,13378,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,7191,IndiGo,Cochin
+Banglore,3625,SpiceJet,Delhi
+Delhi,6841,GoAir,Cochin
+Kolkata,11134,Jet Airways,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Banglore,12346,Air India,New Delhi
+Banglore,4544,Jet Airways,Delhi
+Delhi,13376,Jet Airways,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Kolkata,5515,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Chennai,3597,IndiGo,Kolkata
+Delhi,15353,Multiple carriers,Cochin
+Kolkata,9899,Jet Airways,Banglore
+Banglore,7303,IndiGo,New Delhi
+Banglore,13817,Jet Airways,New Delhi
+Delhi,19329,Jet Airways,Cochin
+Delhi,16289,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,10975,Air India,Cochin
+Kolkata,4384,Air Asia,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,10919,Jet Airways,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Delhi,10877,Multiple carriers,Cochin
+Delhi,15129,Jet Airways,Cochin
+Delhi,7191,IndiGo,Cochin
+Kolkata,6686,GoAir,Banglore
+Delhi,7530,Multiple carriers,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Kolkata,13626,Jet Airways,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,5406,IndiGo,Cochin
+Delhi,4611,SpiceJet,Cochin
+Kolkata,5069,IndiGo,Banglore
+Banglore,3898,GoAir,Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,6943,Multiple carriers,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Delhi,16079,Jet Airways,Cochin
+Banglore,8033,IndiGo,New Delhi
+Banglore,6860,IndiGo,New Delhi
+Delhi,6953,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,4174,IndiGo,Banglore
+Delhi,12819,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Delhi,5000,IndiGo,Cochin
+Banglore,13366,Air India,New Delhi
+Mumbai,12395,Vistara,Hyderabad
+Kolkata,7452,Air India,Banglore
+Delhi,15554,Jet Airways,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Kolkata,6565,IndiGo,Banglore
+Mumbai,1965,SpiceJet,Hyderabad
+Chennai,3332,SpiceJet,Kolkata
+Banglore,6208,IndiGo,New Delhi
+Banglore,11161,Air India,New Delhi
+Kolkata,12224,Air India,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Banglore,12284,Jet Airways,New Delhi
+Delhi,7480,Air India,Cochin
+Delhi,17024,Jet Airways,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,6069,IndiGo,Cochin
+Banglore,6065,Vistara,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,14231,Jet Airways,Banglore
+Mumbai,12395,Vistara,Hyderabad
+Delhi,5636,IndiGo,Cochin
+Delhi,5232,Air India,Cochin
+Delhi,14714,Jet Airways,Cochin
+Chennai,3850,IndiGo,Kolkata
+Delhi,7258,Air India,Cochin
+Banglore,17471,Jet Airways,New Delhi
+Banglore,4423,SpiceJet,Delhi
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,13377,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Banglore,5626,Air India,New Delhi
+Banglore,6860,IndiGo,New Delhi
+Delhi,6628,IndiGo,Cochin
+Delhi,11627,Jet Airways,Cochin
+Kolkata,4174,SpiceJet,Banglore
+Delhi,14714,Jet Airways,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,12373,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,7870,Air Asia,Banglore
+Banglore,8016,Jet Airways,Delhi
+Delhi,10975,Air India,Cochin
+Chennai,3850,IndiGo,Kolkata
+Kolkata,4804,IndiGo,Banglore
+Delhi,15554,Jet Airways,Cochin
+Kolkata,4465,SpiceJet,Banglore
+Kolkata,11841,Jet Airways,Banglore
+Delhi,19332,Multiple carriers,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,4591,IndiGo,Delhi
+Kolkata,5192,IndiGo,Banglore
+Delhi,10577,Jet Airways,Cochin
+Delhi,15129,Jet Airways,Cochin
+Delhi,11789,Multiple carriers,Cochin
+Delhi,8372,Air India,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Banglore,5613,Vistara,Delhi
+Banglore,7229,Jet Airways,Delhi
+Delhi,6093,IndiGo,Cochin
+Delhi,15544,Jet Airways,Cochin
+Delhi,6296,GoAir,Cochin
+Kolkata,4804,IndiGo,Banglore
+Banglore,4284,Air Asia,New Delhi
+Delhi,6558,IndiGo,Cochin
+Delhi,5775,IndiGo,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Delhi,17024,Jet Airways,Cochin
+Mumbai,4050,Jet Airways,Hyderabad
+Mumbai,14219,Air India,Hyderabad
+Banglore,26890,Jet Airways,New Delhi
+Delhi,9653,Air India,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,8849,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,10756,Air India,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,9899,Jet Airways,Banglore
+Delhi,12242,Jet Airways,Cochin
+Delhi,10368,Jet Airways,Cochin
+Mumbai,5755,IndiGo,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Kolkata,6643,SpiceJet,Banglore
+Delhi,9845,Multiple carriers Premium economy,Cochin
+Kolkata,11134,Jet Airways,Banglore
+Delhi,5583,SpiceJet,Cochin
+Delhi,6069,IndiGo,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Delhi,10283,Air India,Cochin
+Kolkata,7795,Air India,Banglore
+Delhi,13977,Multiple carriers,Cochin
+Delhi,10919,Jet Airways,Cochin
+Kolkata,6038,IndiGo,Banglore
+Delhi,5601,IndiGo,Cochin
+Delhi,12351,IndiGo,Cochin
+Delhi,6094,Air India,Cochin
+Delhi,7575,Multiple carriers,Cochin
+Delhi,16079,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,13470,Air Asia,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,16289,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,5403,Vistara,Delhi
+Delhi,12373,Jet Airways,Cochin
+Mumbai,13552,SpiceJet,Hyderabad
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,22619,Air India,Hyderabad
+Delhi,8625,Multiple carriers,Cochin
+Banglore,4777,IndiGo,New Delhi
+Delhi,5000,IndiGo,Cochin
+Delhi,21954,Jet Airways,Cochin
+Delhi,11627,Jet Airways,Cochin
+Kolkata,13731,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Banglore,6992,Jet Airways,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Delhi,14924,Jet Airways,Cochin
+Delhi,18371,Jet Airways,Cochin
+Chennai,7295,IndiGo,Kolkata
+Banglore,9292,Air India,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Kolkata,4150,IndiGo,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Delhi,5601,IndiGo,Cochin
+Kolkata,14960,Air India,Banglore
+Delhi,13377,Multiple carriers,Cochin
+Mumbai,3342,IndiGo,Hyderabad
+Banglore,8016,Jet Airways,Delhi
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,10031,Jet Airways,Banglore
+Delhi,7258,Air India,Cochin
+Banglore,4030,Jet Airways,Delhi
+Delhi,13381,Air India,Cochin
+Delhi,16704,Jet Airways,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,7064,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Banglore,4668,Vistara,Delhi
+Kolkata,4107,Air Asia,Banglore
+Delhi,5894,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Delhi,6451,Air Asia,Cochin
+Delhi,10975,Air India,Cochin
+Delhi,14746,Air India,Cochin
+Delhi,11410,Air Asia,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Delhi,13381,Air India,Cochin
+Delhi,15078,Multiple carriers,Cochin
+Kolkata,8891,Air India,Banglore
+Kolkata,7757,Jet Airways,Banglore
+Banglore,4441,Air India,Delhi
+Kolkata,10031,Jet Airways,Banglore
+Banglore,4823,IndiGo,Delhi
+Kolkata,8576,Air India,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Delhi,12373,Jet Airways,Cochin
+Kolkata,11432,Air India,Banglore
+Mumbai,3175,IndiGo,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Delhi,13014,Jet Airways,Cochin
+Delhi,7563,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,6282,IndiGo,Cochin
+Delhi,11200,Multiple carriers,Cochin
+Banglore,5613,Vistara,Delhi
+Delhi,5601,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,14306,IndiGo,New Delhi
+Kolkata,7064,Jet Airways,Banglore
+Delhi,18371,Jet Airways,Cochin
+Delhi,13591,Air India,Cochin
+Delhi,10368,Jet Airways,Cochin
+Delhi,18275,Multiple carriers,Cochin
+Banglore,3749,IndiGo,Delhi
+Kolkata,6810,Air Asia,Banglore
+Delhi,7485,Multiple carriers,Cochin
+Kolkata,5510,Air India,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,6723,Multiple carriers,Cochin
+Delhi,8307,Multiple carriers,Cochin
+Delhi,6146,GoAir,Cochin
+Delhi,15129,Jet Airways,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Banglore,4544,Jet Airways,Delhi
+Banglore,5198,Jet Airways,Delhi
+Delhi,7503,IndiGo,Cochin
+Banglore,12314,GoAir,New Delhi
+Delhi,8372,Air India,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Banglore,8016,Jet Airways,Delhi
+Chennai,6297,IndiGo,Kolkata
+Kolkata,14388,Jet Airways,Banglore
+Delhi,6393,GoAir,Cochin
+Kolkata,14939,Jet Airways,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Delhi,14871,IndiGo,Cochin
+Banglore,4319,SpiceJet,Delhi
+Kolkata,13067,Jet Airways,Banglore
+Banglore,26890,Jet Airways,New Delhi
+Banglore,9134,Jet Airways,New Delhi
+Banglore,3943,IndiGo,Delhi
+Delhi,8879,Air India,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,5644,IndiGo,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Banglore,3971,SpiceJet,Delhi
+Delhi,17024,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,13376,Jet Airways,Cochin
+Delhi,9905,Jet Airways,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Delhi,7740,Multiple carriers,Cochin
+Delhi,9794,Multiple carriers,Cochin
+Banglore,17471,Jet Airways,New Delhi
+Delhi,15129,Jet Airways,Cochin
+Kolkata,11467,Jet Airways,Banglore
+Kolkata,6528,Air India,Banglore
+Delhi,8266,Multiple carriers,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,17501,Jet Airways,Hyderabad
+Banglore,8273,Air India,Delhi
+Delhi,10703,Air India,Cochin
+Delhi,8510,Multiple carriers,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,18275,Multiple carriers,Cochin
+Delhi,6356,SpiceJet,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Delhi,13029,Jet Airways,Cochin
+Banglore,4340,GoAir,Delhi
+Kolkata,12224,Air India,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,4174,IndiGo,Banglore
+Banglore,14887,Air India,New Delhi
+Delhi,12853,Multiple carriers,Cochin
+Banglore,3383,Air Asia,Delhi
+Banglore,11111,GoAir,New Delhi
+Banglore,7229,Jet Airways,Delhi
+Banglore,4030,Jet Airways,Delhi
+Delhi,14871,IndiGo,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,14533,Multiple carriers,Cochin
+Delhi,7258,Air India,Cochin
+Delhi,4812,SpiceJet,Cochin
+Kolkata,12384,Jet Airways,Banglore
+Delhi,8603,Air India,Cochin
+Delhi,8603,Air India,Cochin
+Kolkata,14231,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,11410,Air Asia,Cochin
+Banglore,12725,Air India,New Delhi
+Delhi,13292,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Chennai,3850,IndiGo,Kolkata
+Kolkata,8479,SpiceJet,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Banglore,5228,Air India,Delhi
+Kolkata,9397,Vistara,Banglore
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,10651,Air India,Cochin
+Banglore,4282,Air Asia,Delhi
+Kolkata,10697,Air India,Banglore
+Kolkata,9314,Jet Airways,Banglore
+Chennai,3540,IndiGo,Kolkata
+Delhi,9443,Air India,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Mumbai,2437,IndiGo,Hyderabad
+Delhi,6104,IndiGo,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Delhi,7408,Multiple carriers,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Banglore,8016,Jet Airways,Delhi
+Delhi,10197,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,12692,Jet Airways,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,7335,GoAir,Banglore
+Banglore,7229,Jet Airways,Delhi
+Banglore,4353,Vistara,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Banglore,12295,Jet Airways,New Delhi
+Delhi,12898,Jet Airways,Cochin
+Kolkata,7927,Vistara,Banglore
+Banglore,4483,Air Asia,Delhi
+Banglore,19225,Jet Airways,New Delhi
+Delhi,4692,GoAir,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Delhi,6270,IndiGo,Cochin
+Kolkata,13584,Jet Airways,Banglore
+Delhi,13180,Jet Airways,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Delhi,6216,Vistara,Cochin
+Delhi,15135,Multiple carriers,Cochin
+Delhi,15136,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,12384,Jet Airways,Banglore
+Kolkata,9314,Jet Airways,Banglore
+Kolkata,9314,Jet Airways,Banglore
+Delhi,10454,Air India,Cochin
+Delhi,8372,Air India,Cochin
+Delhi,11848,Jet Airways,Cochin
+Delhi,6416,IndiGo,Cochin
+Mumbai,3342,IndiGo,Hyderabad
+Kolkata,10118,Jet Airways,Banglore
+Kolkata,14960,Air India,Banglore
+Delhi,6818,IndiGo,Cochin
+Kolkata,5510,Air India,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Delhi,7038,Multiple carriers,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Delhi,14300,Jet Airways,Cochin
+Kolkata,8366,Air India,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Kolkata,8452,Vistara,Banglore
+Kolkata,8567,IndiGo,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Delhi,8341,Air India,Cochin
+Delhi,12373,Jet Airways,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Kolkata,13994,Jet Airways,Banglore
+Banglore,4777,IndiGo,New Delhi
+Delhi,7038,Multiple carriers,Cochin
+Mumbai,3175,IndiGo,Hyderabad
+Delhi,7408,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,15974,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Banglore,4423,IndiGo,Delhi
+Delhi,15129,Jet Airways,Cochin
+Delhi,8285,IndiGo,Cochin
+Mumbai,3100,Air India,Hyderabad
+Banglore,25430,Air India,New Delhi
+Mumbai,2385,SpiceJet,Hyderabad
+Kolkata,11316,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Kolkata,7662,Air India,Banglore
+Kolkata,14231,Jet Airways,Banglore
+Delhi,6838,IndiGo,Cochin
+Delhi,13376,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,8574,IndiGo,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Delhi,12192,Multiple carriers,Cochin
+Mumbai,4050,Jet Airways,Hyderabad
+Banglore,6722,GoAir,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7408,Multiple carriers,Cochin
+Delhi,14189,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Delhi,7155,Multiple carriers,Cochin
+Kolkata,9899,Jet Airways,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Banglore,4823,IndiGo,Delhi
+Banglore,4544,Jet Airways,Delhi
+Banglore,14752,Air India,New Delhi
+Kolkata,11542,Air India,Banglore
+Delhi,7202,Jet Airways,Cochin
+Delhi,11098,Multiple carriers,Cochin
+Mumbai,2575,Air India,Hyderabad
+Delhi,6673,Multiple carriers,Cochin
+Banglore,14306,IndiGo,New Delhi
+Delhi,15554,Jet Airways,Cochin
+Kolkata,9314,Jet Airways,Banglore
+Mumbai,4995,Jet Airways,Hyderabad
+Banglore,7832,Jet Airways,New Delhi
+Kolkata,8586,Jet Airways,Banglore
+Delhi,6094,Air India,Cochin
+Delhi,13292,Jet Airways,Cochin
+Delhi,10368,Jet Airways,Cochin
+Delhi,9718,Multiple carriers,Cochin
+Banglore,7412,Jet Airways,New Delhi
+Delhi,10441,Air India,Cochin
+Delhi,14871,IndiGo,Cochin
+Delhi,15554,Jet Airways,Cochin
+Banglore,36235,Jet Airways,New Delhi
+Mumbai,3175,IndiGo,Hyderabad
+Chennai,3597,SpiceJet,Kolkata
+Mumbai,1965,SpiceJet,Hyderabad
+Delhi,12717,Multiple carriers,Cochin
+Delhi,6015,IndiGo,Cochin
+Banglore,5615,Air Asia,New Delhi
+Delhi,7845,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,27210,Jet Airways,New Delhi
+Kolkata,4174,IndiGo,Banglore
+Delhi,6883,Multiple carriers,Cochin
+Delhi,6883,Multiple carriers,Cochin
+Kolkata,8355,Jet Airways,Banglore
+Banglore,5469,SpiceJet,New Delhi
+Banglore,6478,Jet Airways,Delhi
+Banglore,11913,Vistara,New Delhi
+Delhi,7006,IndiGo,Cochin
+Kolkata,12681,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Banglore,6220,IndiGo,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,8576,Air India,Banglore
+Kolkata,10031,Jet Airways,Banglore
+Delhi,12819,Jet Airways,Cochin
+Delhi,5052,GoAir,Cochin
+Banglore,22270,Jet Airways,New Delhi
+Banglore,5613,Vistara,Delhi
+Kolkata,3873,SpiceJet,Banglore
+Delhi,6015,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,2227,SpiceJet,Hyderabad
+Banglore,7229,Jet Airways,Delhi
+Delhi,10368,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,12192,Multiple carriers,Cochin
+Kolkata,12121,Jet Airways,Banglore
+Delhi,16163,Air India,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Banglore,5780,IndiGo,Delhi
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,6496,IndiGo,Cochin
+Delhi,12488,Air India,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,2647,SpiceJet,Hyderabad
+Banglore,12649,IndiGo,New Delhi
+Delhi,8266,Multiple carriers,Cochin
+Delhi,6216,Vistara,Cochin
+Banglore,4423,IndiGo,Delhi
+Banglore,17996,Jet Airways,New Delhi
+Delhi,5726,SpiceJet,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Delhi,15554,Jet Airways,Cochin
+Delhi,12819,Jet Airways,Cochin
+Delhi,7198,Multiple carriers,Cochin
+Delhi,5073,IndiGo,Cochin
+Banglore,3943,IndiGo,Delhi
+Mumbai,3205,Jet Airways,Hyderabad
+Banglore,3257,SpiceJet,Delhi
+Kolkata,4804,IndiGo,Banglore
+Banglore,10231,IndiGo,New Delhi
+Delhi,12898,Jet Airways,Cochin
+Mumbai,2227,IndiGo,Hyderabad
+Kolkata,9258,Air India,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Mumbai,8040,Jet Airways,Hyderabad
+Banglore,3419,GoAir,Delhi
+Banglore,8016,Jet Airways,Delhi
+Banglore,7229,Jet Airways,Delhi
+Delhi,4959,GoAir,Cochin
+Kolkata,10151,Air India,Banglore
+Delhi,10703,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7205,IndiGo,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Kolkata,13994,Jet Airways,Banglore
+Delhi,6015,IndiGo,Cochin
+Kolkata,4226,IndiGo,Banglore
+Delhi,9483,Jet Airways,Cochin
+Banglore,5198,Jet Airways,Delhi
+Delhi,10368,Jet Airways,Cochin
+Chennai,11982,Vistara,Kolkata
+Banglore,8032,Air India,New Delhi
+Kolkata,5510,Air India,Banglore
+Delhi,8177,IndiGo,Cochin
+Delhi,11410,Air Asia,Cochin
+Delhi,9385,GoAir,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,11999,Multiple carriers,Cochin
+Delhi,14300,Jet Airways,Cochin
+Mumbai,2175,SpiceJet,Hyderabad
+Delhi,14431,Air India,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,3809,IndiGo,Banglore
+Delhi,7354,Multiple carriers,Cochin
+Delhi,12537,Multiple carriers,Cochin
+Delhi,9719,Air India,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Mumbai,4995,Jet Airways,Hyderabad
+Banglore,4591,IndiGo,Delhi
+Kolkata,7662,Air India,Banglore
+Chennai,3850,IndiGo,Kolkata
+Delhi,6442,IndiGo,Cochin
+Delhi,11378,IndiGo,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,6057,Air India,Cochin
+Banglore,5176,Air India,Delhi
+Delhi,13014,Jet Airways,Cochin
+Banglore,7917,IndiGo,New Delhi
+Delhi,5583,SpiceJet,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,7191,IndiGo,Cochin
+Mumbai,3210,Jet Airways,Hyderabad
+Delhi,14871,IndiGo,Cochin
+Delhi,8099,Multiple carriers,Cochin
+Kolkata,8366,Air India,Banglore
+Chennai,6297,IndiGo,Kolkata
+Delhi,18286,Multiple carriers,Cochin
+Delhi,17024,Jet Airways,Cochin
+Banglore,6144,Jet Airways,Delhi
+Delhi,13941,Multiple carriers,Cochin
+Banglore,3702,Jet Airways,Delhi
+Delhi,5583,SpiceJet,Cochin
+Mumbai,10208,Air India,Hyderabad
+Kolkata,12384,Jet Airways,Banglore
+Kolkata,17049,Air India,Banglore
+Delhi,7006,IndiGo,Cochin
+Kolkata,12723,Air India,Banglore
+Delhi,10577,Jet Airways,Cochin
+Banglore,16736,Jet Airways,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,7155,Multiple carriers,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,8714,Air India,New Delhi
+Kolkata,10953,Jet Airways,Banglore
+Kolkata,10203,Air India,Banglore
+Delhi,12373,Jet Airways,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,12121,Jet Airways,Banglore
+Delhi,5586,Vistara,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Delhi,5409,SpiceJet,Cochin
+Delhi,7178,Multiple carriers,Cochin
+Delhi,5797,Multiple carriers,Cochin
+Kolkata,13759,Jet Airways,Banglore
+Kolkata,13873,Air India,Banglore
+Delhi,16079,Jet Airways,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,10844,Jet Airways,Banglore
+Banglore,3573,SpiceJet,Delhi
+Kolkata,8066,Jet Airways,Banglore
+Delhi,14053,Jet Airways,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Delhi,5351,SpiceJet,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Delhi,10394,IndiGo,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,13727,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,7074,Air Asia,New Delhi
+Delhi,17267,Multiple carriers,Cochin
+Delhi,14067,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,4823,IndiGo,Delhi
+Banglore,4483,Air Asia,Delhi
+Kolkata,14960,Air India,Banglore
+Banglore,7171,Air India,Delhi
+Kolkata,12173,Air India,Banglore
+Banglore,11392,Air India,New Delhi
+Kolkata,16057,Air India,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Banglore,4030,Jet Airways,Delhi
+Kolkata,4226,IndiGo,Banglore
+Delhi,11050,Air India,Cochin
+Banglore,6961,Air India,Delhi
+Kolkata,14231,Jet Airways,Banglore
+Delhi,10919,Jet Airways,Cochin
+Delhi,10913,Air India,Cochin
+Chennai,5277,IndiGo,Kolkata
+Delhi,7485,Multiple carriers,Cochin
+Kolkata,14231,Jet Airways,Banglore
+Delhi,4201,GoAir,Cochin
+Delhi,7931,Air India,Cochin
+Delhi,6513,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Kolkata,6218,IndiGo,Banglore
+Delhi,8603,Air India,Cochin
+Delhi,7318,IndiGo,Cochin
+Delhi,13504,Multiple carriers,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Kolkata,5224,IndiGo,Banglore
+Kolkata,12692,Jet Airways,Banglore
+Kolkata,9689,Jet Airways,Banglore
+Kolkata,13033,Air India,Banglore
+Kolkata,13626,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Kolkata,12121,Jet Airways,Banglore
+Banglore,3419,IndiGo,Delhi
+Kolkata,13033,Air India,Banglore
+Kolkata,4174,IndiGo,Banglore
+Delhi,6152,Air Asia,Cochin
+Delhi,5201,Air India,Cochin
+Banglore,9134,Jet Airways,New Delhi
+Kolkata,13243,Air India,Banglore
+Delhi,15129,Jet Airways,Cochin
+Mumbai,2759,Jet Airways,Hyderabad
+Banglore,4423,IndiGo,Delhi
+Kolkata,9187,Vistara,Banglore
+Delhi,7740,Multiple carriers,Cochin
+Banglore,6144,Jet Airways,Delhi
+Delhi,10877,Multiple carriers,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,7048,IndiGo,Cochin
+Delhi,5797,Multiple carriers,Cochin
+Banglore,10573,Air India,New Delhi
+Delhi,7503,IndiGo,Cochin
+Delhi,6104,IndiGo,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Banglore,5769,Jet Airways,Delhi
+Mumbai,3100,Air India,Hyderabad
+Delhi,12373,Jet Airways,Cochin
+Kolkata,3815,SpiceJet,Banglore
+Delhi,14300,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,9736,Multiple carriers,Cochin
+Banglore,7280,Jet Airways,New Delhi
+Delhi,7408,Multiple carriers,Cochin
+Kolkata,13044,Jet Airways,Banglore
+Kolkata,12723,Air India,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Delhi,6316,IndiGo,Cochin
+Delhi,15554,Jet Airways,Cochin
+Mumbai,2385,SpiceJet,Hyderabad
+Delhi,13587,Multiple carriers,Cochin
+Delhi,13790,IndiGo,Cochin
+Delhi,10975,Air India,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Delhi,7198,Multiple carriers,Cochin
+Delhi,13029,Jet Airways,Cochin
+Delhi,12717,Multiple carriers,Cochin
+Delhi,14871,IndiGo,Cochin
+Kolkata,10118,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Mumbai,2071,Jet Airways,Hyderabad
+Banglore,5228,Air India,Delhi
+Banglore,7832,Jet Airways,New Delhi
+Delhi,7005,Multiple carriers,Cochin
+Delhi,14237,Jet Airways,Cochin
+Banglore,3971,SpiceJet,Delhi
+Banglore,3943,IndiGo,Delhi
+Delhi,8574,IndiGo,Cochin
+Delhi,12646,Air India,Cochin
+Delhi,13082,Jet Airways,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Delhi,5135,GoAir,Cochin
+Kolkata,11096,Air India,Banglore
+Banglore,13555,Jet Airways,New Delhi
+Banglore,5403,Vistara,Delhi
+Delhi,15812,Jet Airways,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Delhi,8907,Air India,Cochin
+Kolkata,4145,Air India,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,7845,Multiple carriers,Cochin
+Delhi,8099,Multiple carriers,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Banglore,12734,Air India,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Mumbai,12395,Vistara,Hyderabad
+Kolkata,11134,Jet Airways,Banglore
+Delhi,6540,Jet Airways,Cochin
+Delhi,7354,Multiple carriers,Cochin
+Delhi,9548,Air India,Cochin
+Kolkata,9187,Vistara,Banglore
+Delhi,5054,IndiGo,Cochin
+Kolkata,10413,Air India,Banglore
+Kolkata,4804,IndiGo,Banglore
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,6795,Multiple carriers,Cochin
+Kolkata,4435,Air India,Banglore
+Kolkata,6224,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,6171,IndiGo,Cochin
+Delhi,6093,IndiGo,Cochin
+Kolkata,4174,IndiGo,Banglore
+Mumbai,3342,IndiGo,Hyderabad
+Delhi,13587,Multiple carriers,Cochin
+Delhi,16079,Jet Airways,Cochin
+Delhi,6015,IndiGo,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Delhi,9103,Multiple carriers,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Delhi,11538,Jet Airways,Cochin
+Delhi,8146,IndiGo,Cochin
+Kolkata,6117,Air India,Banglore
+Delhi,17024,Jet Airways,Cochin
+Banglore,22270,Jet Airways,New Delhi
+Kolkata,12692,Jet Airways,Banglore
+Kolkata,8610,Vistara,Banglore
+Delhi,6723,Multiple carriers,Cochin
+Banglore,4878,Vistara,Delhi
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,11134,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Delhi,13587,Multiple carriers,Cochin
+Delhi,16914,Jet Airways,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Delhi,8073,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,5170,IndiGo,Banglore
+Banglore,3398,GoAir,Delhi
+Kolkata,4409,Air Asia,Banglore
+Banglore,8541,Jet Airways,Delhi
+Banglore,4777,IndiGo,New Delhi
+Kolkata,3847,SpiceJet,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Banglore,4668,Vistara,Delhi
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,14781,Jet Airways,Banglore
+Mumbai,4049,IndiGo,Hyderabad
+Kolkata,13584,Jet Airways,Banglore
+Delhi,12373,Jet Airways,Cochin
+Delhi,16079,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Banglore,17471,Jet Airways,New Delhi
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Delhi,10197,Multiple carriers,Cochin
+Delhi,5975,SpiceJet,Cochin
+Delhi,8535,Multiple carriers,Cochin
+Delhi,12537,Multiple carriers,Cochin
+Kolkata,4145,Air India,Banglore
+Mumbai,4049,IndiGo,Hyderabad
+Kolkata,5192,Air Asia,Banglore
+Banglore,6121,Air India,Delhi
+Delhi,8669,Air India,Cochin
+Delhi,8476,Multiple carriers,Cochin
+Mumbai,2647,SpiceJet,Hyderabad
+Delhi,14714,Jet Airways,Cochin
+Delhi,10566,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,8098,Multiple carriers,Cochin
+Delhi,6883,Multiple carriers,Cochin
+Delhi,16108,Multiple carriers,Cochin
+Kolkata,4413,SpiceJet,Banglore
+Delhi,10919,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,10539,Jet Airways,Banglore
+Banglore,4377,IndiGo,New Delhi
+Banglore,6961,Air India,Delhi
+Delhi,7408,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,5198,IndiGo,Banglore
+Delhi,10262,Jet Airways,Cochin
+Banglore,5613,Vistara,Delhi
+Delhi,10262,Jet Airways,Cochin
+Mumbai,5755,IndiGo,Hyderabad
+Chennai,3687,Vistara,Kolkata
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,13542,Multiple carriers,Cochin
+Delhi,12347,Jet Airways,Cochin
+Kolkata,12384,Jet Airways,Banglore
+Delhi,10909,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,6069,IndiGo,Cochin
+Delhi,12898,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,10031,Jet Airways,Banglore
+Delhi,6442,IndiGo,Cochin
+Delhi,9653,Air India,Cochin
+Kolkata,8610,Vistara,Banglore
+Delhi,14714,Jet Airways,Cochin
+Banglore,12599,Air India,New Delhi
+Delhi,9103,Multiple carriers,Cochin
+Delhi,12898,Jet Airways,Cochin
+Mumbai,2647,SpiceJet,Hyderabad
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,12373,Jet Airways,Cochin
+Kolkata,3847,SpiceJet,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,13843,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,13029,Jet Airways,Cochin
+Delhi,14053,Jet Airways,Cochin
+Banglore,26890,Jet Airways,New Delhi
+Kolkata,3841,SpiceJet,Banglore
+Banglore,11003,Air India,New Delhi
+Banglore,5403,Vistara,Delhi
+Delhi,15342,Multiple carriers,Cochin
+Kolkata,12224,Air India,Banglore
+Chennai,6297,IndiGo,Kolkata
+Kolkata,8844,SpiceJet,Banglore
+Delhi,13377,Multiple carriers,Cochin
+Banglore,5706,GoAir,New Delhi
+Delhi,8372,Air India,Cochin
+Delhi,6526,IndiGo,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,3175,IndiGo,Hyderabad
+Delhi,10407,Multiple carriers,Cochin
+Banglore,4423,IndiGo,Delhi
+Kolkata,9555,Vistara,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Kolkata,13059,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Banglore,3419,GoAir,Delhi
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,10203,Air India,Banglore
+Delhi,13029,Jet Airways,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,11134,Jet Airways,Banglore
+Kolkata,8610,Vistara,Banglore
+Kolkata,4174,IndiGo,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Banglore,3971,SpiceJet,Delhi
+Delhi,17531,Jet Airways,Cochin
+Banglore,3573,SpiceJet,Delhi
+Kolkata,8366,Air India,Banglore
+Kolkata,13885,Air India,Banglore
+Delhi,18485,Multiple carriers,Cochin
+Kolkata,4409,Air Asia,Banglore
+Kolkata,8085,Vistara,Banglore
+Delhi,13377,Multiple carriers,Cochin
+Delhi,13538,Air India,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Banglore,4030,Jet Airways,Delhi
+Delhi,14848,Multiple carriers,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Delhi,10975,Air India,Cochin
+Delhi,13029,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Mumbai,4050,Jet Airways,Hyderabad
+Delhi,14714,Jet Airways,Cochin
+Banglore,11213,Air India,New Delhi
+Banglore,4544,Jet Airways,Delhi
+Kolkata,3873,SpiceJet,Banglore
+Delhi,12537,Multiple carriers,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Delhi,16704,Jet Airways,Cochin
+Banglore,8714,Air India,New Delhi
+Delhi,13376,Jet Airways,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Delhi,7670,Multiple carriers,Cochin
+Kolkata,14410,Air India,Banglore
+Delhi,7480,Air India,Cochin
+Kolkata,13584,Jet Airways,Banglore
+Banglore,25735,Jet Airways,New Delhi
+Banglore,4544,Jet Airways,Delhi
+Delhi,8099,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,12557,Jet Airways,Cochin
+Delhi,9564,Jet Airways,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Kolkata,12384,Jet Airways,Banglore
+Delhi,7575,Multiple carriers,Cochin
+Kolkata,14120,Air India,Banglore
+Delhi,6916,Multiple carriers,Cochin
+Delhi,7878,Multiple carriers,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Kolkata,4804,IndiGo,Banglore
+Chennai,3597,SpiceJet,Kolkata
+Kolkata,12723,Air India,Banglore
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,9929,Air India,Cochin
+Kolkata,11841,Jet Airways,Banglore
+Delhi,12373,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,15113,Air India,Cochin
+Delhi,10529,Multiple carriers,Cochin
+Delhi,8875,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,15676,Air India,New Delhi
+Kolkata,7064,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,19595,Jet Airways,Hyderabad
+Kolkata,13941,Jet Airways,Banglore
+Delhi,6790,IndiGo,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Delhi,11491,Air India,Cochin
+Banglore,3943,IndiGo,Delhi
+Banglore,22270,Jet Airways,New Delhi
+Banglore,4878,Vistara,Delhi
+Delhi,14714,Jet Airways,Cochin
+Delhi,10877,Multiple carriers,Cochin
+Delhi,9653,Air India,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Kolkata,5618,IndiGo,Banglore
+Delhi,13727,Multiple carriers,Cochin
+Delhi,4851,Vistara,Cochin
+Kolkata,15187,Air India,Banglore
+Banglore,3419,GoAir,Delhi
+Banglore,3943,IndiGo,Delhi
+Delhi,15129,Jet Airways,Cochin
+Banglore,3419,IndiGo,Delhi
+Delhi,10861,Air India,Cochin
+Delhi,7074,IndiGo,Cochin
+Kolkata,11542,Air India,Banglore
+Delhi,6968,IndiGo,Cochin
+Banglore,5769,Jet Airways,Delhi
+Kolkata,7927,Vistara,Banglore
+Kolkata,13044,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Banglore,4319,SpiceJet,Delhi
+Delhi,16079,Jet Airways,Cochin
+Banglore,54826,Jet Airways,New Delhi
+Delhi,12351,IndiGo,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Banglore,13817,Jet Airways,New Delhi
+Banglore,3625,SpiceJet,Delhi
+Mumbai,18293,Air India,Hyderabad
+Banglore,5613,Vistara,Delhi
+Delhi,11038,Air India,Cochin
+Banglore,4077,IndiGo,Delhi
+Delhi,6883,Multiple carriers,Cochin
+Banglore,19508,Air India,New Delhi
+Banglore,8714,Air India,New Delhi
+Kolkata,4804,IndiGo,Banglore
+Delhi,15078,Multiple carriers,Cochin
+Kolkata,4807,SpiceJet,Banglore
+Delhi,21829,Multiple carriers,Cochin
+Banglore,5403,Vistara,New Delhi
+Banglore,26890,Jet Airways,New Delhi
+Kolkata,7335,GoAir,Banglore
+Delhi,9412,Jet Airways,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,4990,IndiGo,Delhi
+Delhi,16704,Jet Airways,Cochin
+Delhi,7711,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,6007,Multiple carriers,Cochin
+Kolkata,12219,Air India,Banglore
+Banglore,3898,GoAir,Delhi
+Kolkata,11467,Jet Airways,Banglore
+Kolkata,12534,Air India,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Banglore,4377,SpiceJet,New Delhi
+Chennai,11982,Vistara,Kolkata
+Banglore,4423,SpiceJet,Delhi
+Delhi,17234,Jet Airways,Cochin
+Kolkata,8295,Vistara,Banglore
+Delhi,15864,Jet Airways,Cochin
+Banglore,3398,GoAir,Delhi
+Delhi,7198,Multiple carriers,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,13014,Jet Airways,Cochin
+Kolkata,6528,Air India,Banglore
+Delhi,13292,Jet Airways,Cochin
+Delhi,15129,Jet Airways,Cochin
+Delhi,11071,Air India,Cochin
+Kolkata,4174,SpiceJet,Banglore
+Delhi,11299,Multiple carriers,Cochin
+Delhi,12373,Jet Airways,Cochin
+Banglore,13439,Air India,New Delhi
+Kolkata,4804,IndiGo,Banglore
+Kolkata,11642,Air India,Banglore
+Banglore,3419,IndiGo,Delhi
+Kolkata,6103,IndiGo,Banglore
+Kolkata,13033,Air India,Banglore
+Banglore,11245,Jet Airways,New Delhi
+Kolkata,10056,Jet Airways,Banglore
+Kolkata,10539,Jet Airways,Banglore
+Chennai,5277,IndiGo,Kolkata
+Kolkata,11936,Air India,Banglore
+Delhi,13014,Jet Airways,Cochin
+Kolkata,8820,Vistara,Banglore
+Delhi,12373,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,7438,Jet Airways,Cochin
+Kolkata,4148,IndiGo,Banglore
+Chennai,3597,IndiGo,Kolkata
+Kolkata,5192,Air Asia,Banglore
+Banglore,16736,Jet Airways,New Delhi
+Delhi,7933,Multiple carriers,Cochin
+Delhi,8879,Air India,Cochin
+Delhi,5000,IndiGo,Cochin
+Kolkata,8137,Vistara,Banglore
+Delhi,22096,Air India,Cochin
+Banglore,4273,SpiceJet,New Delhi
+Banglore,35185,Jet Airways,New Delhi
+Kolkata,4226,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Kolkata,6301,IndiGo,Banglore
+Kolkata,13222,Air India,Banglore
+Delhi,12898,Jet Airways,Cochin
+Banglore,12127,Air India,New Delhi
+Kolkata,13067,Jet Airways,Banglore
+Kolkata,9920,Air India,Banglore
+Banglore,4239,GoAir,Delhi
+Delhi,14714,Jet Airways,Cochin
+Kolkata,6218,IndiGo,Banglore
+Chennai,7295,IndiGo,Kolkata
+Delhi,7408,Multiple carriers,Cochin
+Kolkata,13994,Jet Airways,Banglore
+Kolkata,5224,IndiGo,Banglore
+Mumbai,4391,SpiceJet,Hyderabad
+Kolkata,14109,Air India,Banglore
+Banglore,4885,SpiceJet,Delhi
+Banglore,8016,Jet Airways,Delhi
+Delhi,12524,Multiple carriers,Cochin
+Delhi,6017,Jet Airways,Cochin
+Delhi,10441,Air India,Cochin
+Banglore,3625,SpiceJet,Delhi
+Delhi,15586,Air India,Cochin
+Delhi,7199,Air India,Cochin
+Delhi,12273,Jet Airways,Cochin
+Delhi,7530,Multiple carriers,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,11753,Air India,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Delhi,10208,IndiGo,Cochin
+Delhi,5054,IndiGo,Cochin
+Delhi,14871,IndiGo,Cochin
+Delhi,12373,Jet Airways,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,10661,Jet Airways,Banglore
+Delhi,9794,Multiple carriers,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Chennai,7298,SpiceJet,Kolkata
+Banglore,7648,IndiGo,New Delhi
+Kolkata,10676,Air India,Banglore
+Banglore,6961,Air India,Delhi
+Delhi,6979,IndiGo,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Delhi,6838,IndiGo,Cochin
+Delhi,6542,Jet Airways,Cochin
+Delhi,12239,Jet Airways,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,4148,IndiGo,Banglore
+Delhi,16840,Multiple carriers,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Delhi,7923,IndiGo,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,13044,Jet Airways,Banglore
+Delhi,10197,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,9929,Air India,Cochin
+Delhi,6017,Jet Airways,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Delhi,5704,Air India,Cochin
+Delhi,14714,Jet Airways,Cochin
+Banglore,5228,Air India,Delhi
+Kolkata,11467,Jet Airways,Banglore
+Banglore,4668,Vistara,Delhi
+Banglore,4591,IndiGo,Delhi
+Banglore,3943,IndiGo,Delhi
+Banglore,5228,Air India,Delhi
+Delhi,12242,Jet Airways,Cochin
+Delhi,11185,Air India,Cochin
+Delhi,6573,IndiGo,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,14960,Air India,Banglore
+Chennai,4332,IndiGo,Kolkata
+Banglore,7652,Air Asia,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Banglore,4319,SpiceJet,Delhi
+Delhi,10929,Jet Airways,Cochin
+Kolkata,11491,Air India,Banglore
+Delhi,6015,IndiGo,Cochin
+Kolkata,12692,Jet Airways,Banglore
+Kolkata,4384,Air Asia,Banglore
+Banglore,3943,IndiGo,Delhi
+Delhi,12373,Jet Airways,Cochin
+Banglore,19225,Jet Airways,New Delhi
+Delhi,14053,Jet Airways,Cochin
+Banglore,5911,Air India,Delhi
+Delhi,10877,Multiple carriers,Cochin
+Kolkata,7757,Jet Airways,Banglore
+Delhi,6558,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,12373,Jet Airways,Cochin
+Banglore,5198,Jet Airways,Delhi
+Kolkata,6064,IndiGo,Banglore
+Delhi,15029,Jet Airways,Cochin
+Delhi,10909,Jet Airways,Cochin
+Delhi,18492,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,8781,Jet Airways,Banglore
+Delhi,6442,IndiGo,Cochin
+Mumbai,20120,Jet Airways,Hyderabad
+Banglore,4878,Vistara,Delhi
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,9630,SpiceJet,Banglore
+Kolkata,8610,Vistara,Banglore
+Chennai,3687,Vistara,Kolkata
+Kolkata,8452,Vistara,Banglore
+Banglore,3943,IndiGo,Delhi
+Mumbai,3342,IndiGo,Hyderabad
+Kolkata,13067,Jet Airways,Banglore
+Banglore,4878,Vistara,Delhi
+Kolkata,14388,Jet Airways,Banglore
+Delhi,16704,Jet Airways,Cochin
+Mumbai,3100,Air India,Hyderabad
+Banglore,13387,Air India,New Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,13029,Jet Airways,Cochin
+Banglore,3919,SpiceJet,Delhi
+Chennai,3850,IndiGo,Kolkata
+Delhi,8839,Air India,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Kolkata,13941,Jet Airways,Banglore
+Kolkata,13007,Air India,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Mumbai,2071,Jet Airways,Hyderabad
+Delhi,4256,Jet Airways,Cochin
+Banglore,7923,Vistara,New Delhi
+Kolkata,3782,Air Asia,Banglore
+Kolkata,12384,Jet Airways,Banglore
+Delhi,8565,Multiple carriers,Cochin
+Delhi,6232,IndiGo,Cochin
+Banglore,4777,IndiGo,New Delhi
+Kolkata,4145,Air India,Banglore
+Kolkata,5192,Air Asia,Banglore
+Delhi,4729,Air India,Cochin
+Delhi,6093,IndiGo,Cochin
+Kolkata,8891,Air India,Banglore
+Delhi,12242,Jet Airways,Cochin
+Kolkata,11467,Jet Airways,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Delhi,10197,Multiple carriers,Cochin
+Banglore,17261,Jet Airways,New Delhi
+Delhi,7480,Air India,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,4439,SpiceJet,Banglore
+Delhi,10368,Jet Airways,Cochin
+Delhi,6065,SpiceJet,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,5406,IndiGo,Cochin
+Delhi,12142,Jet Airways,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,15434,Air India,New Delhi
+Kolkata,10676,Air India,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,13014,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Mumbai,9678,Air India,Hyderabad
+Kolkata,14781,Jet Airways,Banglore
+Delhi,10197,Multiple carriers,Cochin
+Delhi,10861,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7480,Air India,Cochin
+Delhi,5684,IndiGo,Cochin
+Delhi,14714,Jet Airways,Cochin
+Kolkata,9314,Jet Airways,Banglore
+Kolkata,4435,Air India,Banglore
+Delhi,11789,Multiple carriers,Cochin
+Banglore,3919,SpiceJet,Delhi
+Banglore,5198,Jet Airways,Delhi
+Banglore,4273,SpiceJet,New Delhi
+Kolkata,8820,Vistara,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Kolkata,8085,Vistara,Banglore
+Kolkata,10539,Jet Airways,Banglore
+Kolkata,14676,Jet Airways,Banglore
+Delhi,6017,Jet Airways,Cochin
+Banglore,4544,Jet Airways,Delhi
+Mumbai,4140,Trujet,Hyderabad
+Banglore,7229,Jet Airways,Delhi
+Delhi,16373,Air India,Cochin
+Kolkata,10991,Air India,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Banglore,14305,Air India,New Delhi
+Delhi,6752,Air Asia,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Delhi,4729,IndiGo,Cochin
+Delhi,7670,Multiple carriers,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Banglore,7229,Jet Airways,Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,3782,Air Asia,Banglore
+Delhi,12898,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Delhi,9627,Multiple carriers,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,6985,IndiGo,Banglore
+Mumbai,8040,Jet Airways,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Delhi,10678,Multiple carriers,Cochin
+Kolkata,14231,Jet Airways,Banglore
+Kolkata,8529,Jet Airways,Banglore
+Delhi,11753,Air India,Cochin
+Delhi,16704,Jet Airways,Cochin
+Kolkata,13374,Jet Airways,Banglore
+Mumbai,3625,Air India,Hyderabad
+Delhi,16079,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,9595,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,12744,Air India,Banglore
+Banglore,6961,Air India,Delhi
+Kolkata,9663,Jet Airways,Banglore
+Delhi,7575,Multiple carriers,Cochin
+Banglore,13355,Air India,New Delhi
+Kolkata,12592,Air India,Banglore
+Mumbai,3625,Air India,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,9443,Air India,Cochin
+Delhi,18959,Air India,Cochin
+Mumbai,4784,IndiGo,Hyderabad
+Kolkata,7893,Air India,Banglore
+Delhi,14431,Air India,Cochin
+Banglore,79512,Jet Airways Business,New Delhi
+Mumbai,3210,Jet Airways,Hyderabad
+Delhi,13677,Multiple carriers,Cochin
+Delhi,7480,Air India,Cochin
+Delhi,8372,Air India,Cochin
+Delhi,11664,Jet Airways,Cochin
+Banglore,6961,Air India,Delhi
+Banglore,6121,Air India,Delhi
+Banglore,5911,Air India,Delhi
+Banglore,3398,GoAir,Delhi
+Delhi,7530,Multiple carriers,Cochin
+Banglore,3419,GoAir,Delhi
+Banglore,6558,Vistara,New Delhi
+Kolkata,10203,Air India,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Banglore,5575,SpiceJet,New Delhi
+Delhi,6152,Air Asia,Cochin
+Kolkata,5608,Jet Airways,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Delhi,15129,Jet Airways,Cochin
+Banglore,3419,GoAir,Delhi
+Delhi,6218,IndiGo,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,14848,Multiple carriers,Cochin
+Kolkata,9358,Jet Airways,Banglore
+Kolkata,8366,Air India,Banglore
+Delhi,15342,Multiple carriers,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Kolkata,9922,Vistara,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Banglore,4423,SpiceJet,Delhi
+Banglore,3419,IndiGo,Delhi
+Delhi,14714,Jet Airways,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Delhi,6316,IndiGo,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,14676,Jet Airways,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Kolkata,13941,Jet Airways,Banglore
+Delhi,13348,Air India,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,12898,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Mumbai,2017,SpiceJet,Hyderabad
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,3873,SpiceJet,Banglore
+Delhi,6704,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7450,Vistara,New Delhi
+Banglore,16736,Jet Airways,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,10991,Air India,Banglore
+Banglore,3311,SpiceJet,Delhi
+Delhi,7081,IndiGo,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,8372,Air India,Cochin
+Delhi,11701,Air India,Cochin
+Banglore,5769,Jet Airways,Delhi
+Delhi,15965,Multiple carriers,Cochin
+Banglore,4423,SpiceJet,Delhi
+Banglore,6136,Jet Airways,New Delhi
+Banglore,11087,Jet Airways,New Delhi
+Chennai,3540,IndiGo,Kolkata
+Delhi,12898,Jet Airways,Cochin
+Banglore,4591,IndiGo,Delhi
+Delhi,8635,Air India,Cochin
+Delhi,14714,Jet Airways,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Delhi,8835,Multiple carriers,Cochin
+Kolkata,11936,Air India,Banglore
+Delhi,13882,Jet Airways,Cochin
+Delhi,5117,Air India,Cochin
+Banglore,4544,Jet Airways,Delhi
+Delhi,6442,IndiGo,Cochin
+Delhi,10441,Air India,Cochin
+Mumbai,2227,IndiGo,Hyderabad
+Banglore,7229,Jet Airways,Delhi
+Delhi,10262,Jet Airways,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Delhi,5975,SpiceJet,Cochin
+Kolkata,4148,IndiGo,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Mumbai,2759,Jet Airways,Hyderabad
+Banglore,7229,Jet Airways,Delhi
+Delhi,13547,Air India,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,13731,Jet Airways,Banglore
+Kolkata,3815,SpiceJet,Banglore
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,8855,GoAir,Banglore
+Delhi,15129,Jet Airways,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7832,Jet Airways,New Delhi
+Delhi,11150,Jet Airways,Cochin
+Kolkata,8452,Vistara,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,5281,GoAir,Cochin
+Delhi,14667,Air India,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Banglore,28097,Jet Airways,New Delhi
+Banglore,17471,Jet Airways,New Delhi
+Delhi,10577,Jet Airways,Cochin
+Delhi,14848,Multiple carriers,Cochin
+Banglore,4591,IndiGo,Delhi
+Chennai,3597,IndiGo,Kolkata
+Delhi,6938,IndiGo,Cochin
+Kolkata,3807,Air Asia,Banglore
+Delhi,10262,Jet Airways,Cochin
+Kolkata,11432,Air India,Banglore
+Banglore,7229,Jet Airways,New Delhi
+Delhi,14848,Multiple carriers,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,6106,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,15812,Jet Airways,Cochin
+Kolkata,12121,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Delhi,7354,Multiple carriers,Cochin
+Kolkata,4778,IndiGo,Banglore
+Delhi,6838,IndiGo,Cochin
+Delhi,10276,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Banglore,4943,Air India,New Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,12996,Jet Airways,Banglore
+Delhi,9929,Air India,Cochin
+Delhi,9508,Multiple carriers,Cochin
+Delhi,5674,Air India,Cochin
+Chennai,3858,IndiGo,Kolkata
+Kolkata,4804,IndiGo,Banglore
+Delhi,13377,Multiple carriers,Cochin
+Delhi,12898,Jet Airways,Cochin
+Kolkata,4409,Air Asia,Banglore
+Delhi,8759,Air Asia,Cochin
+Banglore,10394,Air India,New Delhi
+Chennai,3858,IndiGo,Kolkata
+Delhi,6253,Air Asia,Cochin
+Delhi,15129,Jet Airways,Cochin
+Kolkata,4773,GoAir,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,12692,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Kolkata,10703,Jet Airways,Banglore
+Delhi,8784,IndiGo,Cochin
+Delhi,11622,Multiple carriers,Cochin
+Chennai,5277,IndiGo,Kolkata
+Delhi,8327,Air Asia,Cochin
+Delhi,6885,IndiGo,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,10112,IndiGo,Cochin
+Delhi,14871,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,2470,Jet Airways,Hyderabad
+Delhi,11622,Air India,Cochin
+Kolkata,8662,Vistara,Banglore
+Delhi,11972,Air India,Cochin
+Delhi,11992,Jet Airways,Cochin
+Delhi,12373,Jet Airways,Cochin
+Delhi,7198,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,6316,IndiGo,Cochin
+Delhi,5998,Air India,Cochin
+Kolkata,13044,Jet Airways,Banglore
+Delhi,9646,Multiple carriers,Cochin
+Delhi,6451,Air Asia,Cochin
+Delhi,5281,GoAir,Cochin
+Mumbai,2228,Jet Airways,Hyderabad
+Banglore,3943,IndiGo,Delhi
+Delhi,11753,Air India,Cochin
+Delhi,12819,Jet Airways,Cochin
+Delhi,8728,Jet Airways,Cochin
+Delhi,4812,SpiceJet,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,8452,Vistara,Banglore
+Kolkata,6762,IndiGo,Banglore
+Banglore,13817,Jet Airways,New Delhi
+Delhi,12898,Jet Airways,Cochin
+Kolkata,3480,IndiGo,Banglore
+Banglore,27992,Jet Airways,New Delhi
+Delhi,7791,Jet Airways,Cochin
+Delhi,5704,Air India,Cochin
+Kolkata,5268,IndiGo,Banglore
+Banglore,3898,GoAir,Delhi
+Kolkata,3847,SpiceJet,Banglore
+Delhi,10877,Multiple carriers,Cochin
+Delhi,8371,Multiple carriers,Cochin
+Delhi,7038,Multiple carriers,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,11841,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Delhi,10262,Jet Airways,Cochin
+Kolkata,4460,Air India,Banglore
+Banglore,7648,IndiGo,New Delhi
+Kolkata,8610,Vistara,Banglore
+Chennai,3597,IndiGo,Kolkata
+Delhi,6442,IndiGo,Cochin
+Delhi,12351,IndiGo,Cochin
+Delhi,14067,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,12102,Vistara,Banglore
+Mumbai,8040,Jet Airways,Hyderabad
+Banglore,7648,IndiGo,New Delhi
+Delhi,6582,IndiGo,Cochin
+Banglore,4668,Vistara,Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,3873,SpiceJet,Banglore
+Delhi,8476,Multiple carriers,Cochin
+Delhi,5636,IndiGo,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,6881,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,4226,IndiGo,Banglore
+Delhi,12373,Jet Airways,Cochin
+Kolkata,10697,Air India,Banglore
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,9443,Air India,Cochin
+Delhi,13029,Jet Airways,Cochin
+Delhi,12347,Jet Airways,Cochin
+Delhi,7408,Multiple carriers,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Delhi,13843,Jet Airways,Cochin
+Kolkata,4174,IndiGo,Banglore
+Delhi,16294,Multiple carriers,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,4423,IndiGo,Delhi
+Delhi,5201,Air India,Cochin
+Banglore,12599,Air India,New Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Kolkata,12797,Air India,Banglore
+Kolkata,13067,Jet Airways,Banglore
+Kolkata,9345,Vistara,Banglore
+Delhi,6818,IndiGo,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,14300,Jet Airways,Cochin
+Delhi,13727,Multiple carriers,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Delhi,16259,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,13217,Air India,Banglore
+Delhi,6637,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,8401,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,12410,Jet Airways,Cochin
+Delhi,15129,Jet Airways,Cochin
+Banglore,4423,IndiGo,Delhi
+Delhi,16079,Jet Airways,Cochin
+Kolkata,15894,Air India,Banglore
+Delhi,9103,Multiple carriers,Cochin
+Delhi,8991,Air India,Cochin
+Kolkata,7893,Air India,Banglore
+Mumbai,4575,IndiGo,Hyderabad
+Kolkata,3873,SpiceJet,Banglore
+Banglore,7832,Jet Airways,New Delhi
+Chennai,3597,IndiGo,Kolkata
+Kolkata,13759,Jet Airways,Banglore
+Banglore,7229,Jet Airways,Delhi
+Kolkata,3873,SpiceJet,Banglore
+Delhi,9794,Multiple carriers,Cochin
+Delhi,6681,Air India,Cochin
+Banglore,4423,IndiGo,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7258,IndiGo,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Delhi,14924,Jet Airways,Cochin
+Banglore,6590,Vistara,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,5515,SpiceJet,Banglore
+Delhi,6643,Jet Airways,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,6493,IndiGo,Cochin
+Kolkata,6218,IndiGo,Banglore
+Delhi,10861,Air India,Cochin
+Delhi,7094,IndiGo,Cochin
+Mumbai,2227,SpiceJet,Hyderabad
+Banglore,4544,Jet Airways,Delhi
+Banglore,7664,Air India,New Delhi
+Banglore,8016,Jet Airways,Delhi
+Kolkata,3807,Air Asia,Banglore
+Delhi,12698,Air India,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Delhi,5601,IndiGo,Cochin
+Delhi,7317,SpiceJet,Cochin
+Kolkata,12797,Air India,Banglore
+Kolkata,4226,IndiGo,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,6628,IndiGo,Cochin
+Banglore,8033,IndiGo,New Delhi
+Delhi,11200,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,5192,Air Asia,Banglore
+Delhi,13014,Jet Airways,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,15603,Multiple carriers,Cochin
+Banglore,4239,GoAir,Delhi
+Kolkata,13044,Jet Airways,Banglore
+Delhi,12898,Jet Airways,Cochin
+Kolkata,6013,SpiceJet,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Delhi,12557,Jet Airways,Cochin
+Delhi,13875,Multiple carriers,Cochin
+Delhi,11507,Jet Airways,Cochin
+Kolkata,5510,Air India,Banglore
+Kolkata,10198,GoAir,Banglore
+Kolkata,8355,Jet Airways,Banglore
+Banglore,8016,Jet Airways,Delhi
+Delhi,6314,IndiGo,Cochin
+Delhi,5831,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,15136,Multiple carriers,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Chennai,3859,SpiceJet,Kolkata
+Kolkata,4174,IndiGo,Banglore
+Banglore,19225,Jet Airways,New Delhi
+Delhi,10518,IndiGo,Cochin
+Banglore,4823,IndiGo,Delhi
+Banglore,7276,Air India,New Delhi
+Delhi,12192,Multiple carriers,Cochin
+Delhi,11410,Air Asia,Cochin
+Kolkata,13033,Air India,Banglore
+Banglore,26890,Jet Airways,New Delhi
+Kolkata,4804,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,12436,Air India,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,17024,Jet Airways,Cochin
+Delhi,9296,Jet Airways,Cochin
+Delhi,6094,Air India,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,10919,Jet Airways,Cochin
+Kolkata,9495,GoAir,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,5201,Air India,Cochin
+Delhi,7090,Air India,Cochin
+Mumbai,4575,IndiGo,Hyderabad
+Delhi,9646,Multiple carriers,Cochin
+Delhi,5636,IndiGo,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Mumbai,4050,Jet Airways,Hyderabad
+Delhi,14714,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,10577,Jet Airways,Cochin
+Banglore,3898,GoAir,Delhi
+Kolkata,14571,Jet Airways,Banglore
+Delhi,10919,Jet Airways,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,6287,IndiGo,Cochin
+Kolkata,8366,Air India,Banglore
+Delhi,15400,Jet Airways,Cochin
+Banglore,8553,Vistara,New Delhi
+Kolkata,3841,SpiceJet,Banglore
+Delhi,10021,Air India,Cochin
+Chennai,3597,SpiceJet,Kolkata
+Chennai,4332,IndiGo,Kolkata
+Banglore,3898,GoAir,Delhi
+Mumbai,21375,Jet Airways,Hyderabad
+Kolkata,8610,Vistara,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,13591,Air India,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Banglore,9134,Jet Airways,New Delhi
+Delhi,10493,Air India,Cochin
+Banglore,8147,Jet Airways,New Delhi
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Banglore,11003,Air India,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,12719,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,7171,Air India,Delhi
+Banglore,4423,SpiceJet,Delhi
+Delhi,12616,Multiple carriers,Cochin
+Delhi,12970,Air India,Cochin
+Kolkata,14914,Jet Airways,Banglore
+Mumbai,3210,Jet Airways,Hyderabad
+Banglore,4632,GoAir,Delhi
+Delhi,12373,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,21829,Multiple carriers,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Delhi,12819,Jet Airways,Cochin
+Delhi,6151,Air Asia,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,15135,Multiple carriers,Cochin
+Delhi,6794,IndiGo,Cochin
+Kolkata,8610,Vistara,Banglore
+Kolkata,12723,Air India,Banglore
+Kolkata,7662,Air India,Banglore
+Delhi,14343,Multiple carriers,Cochin
+Delhi,6795,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Mumbai,16666,Air India,Hyderabad
+Delhi,11098,Multiple carriers,Cochin
+Kolkata,10539,Jet Airways,Banglore
+Delhi,9929,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,12692,Jet Airways,Banglore
+Delhi,9212,Jet Airways,Cochin
+Delhi,13727,Multiple carriers,Cochin
+Banglore,4282,Air Asia,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7480,Air India,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,12373,Jet Airways,Cochin
+Delhi,7215,Multiple carriers,Cochin
+Delhi,7480,Air India,Cochin
+Delhi,8143,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,5621,SpiceJet,Delhi
+Kolkata,9555,Vistara,Banglore
+Banglore,4777,IndiGo,New Delhi
+Banglore,7648,SpiceJet,New Delhi
+Kolkata,10308,IndiGo,Banglore
+Delhi,21219,Jet Airways,Cochin
+Kolkata,11319,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,15078,Multiple carriers,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,4409,Air Asia,Banglore
+Delhi,5054,IndiGo,Cochin
+Banglore,10111,Air India,New Delhi
+Banglore,4273,SpiceJet,New Delhi
+Delhi,8728,Jet Airways,Cochin
+Kolkata,8576,Air India,Banglore
+Banglore,8016,Jet Airways,Delhi
+Banglore,8016,Jet Airways,Delhi
+Kolkata,14151,Jet Airways,Banglore
+Banglore,4423,IndiGo,Delhi
+Mumbai,4050,Jet Airways,Hyderabad
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,5162,Air Asia,Banglore
+Kolkata,13731,Jet Airways,Banglore
+Delhi,7438,Jet Airways,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Banglore,5613,Vistara,Delhi
+Kolkata,5380,IndiGo,Banglore
+Delhi,7438,Jet Airways,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Delhi,6853,Air Asia,Cochin
+Banglore,13555,Jet Airways,New Delhi
+Delhi,5883,IndiGo,Cochin
+Delhi,6171,IndiGo,Cochin
+Mumbai,3175,IndiGo,Hyderabad
+Delhi,4832,IndiGo,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,8603,Air India,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,8452,Vistara,Banglore
+Kolkata,14231,Jet Airways,Banglore
+Delhi,16289,Jet Airways,Cochin
+Banglore,6860,SpiceJet,New Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,9646,Multiple carriers,Cochin
+Chennai,4667,Air India,Kolkata
+Kolkata,4804,IndiGo,Banglore
+Banglore,4545,IndiGo,New Delhi
+Banglore,25735,Jet Airways,New Delhi
+Delhi,12647,Jet Airways,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Chennai,5277,IndiGo,Kolkata
+Delhi,6206,IndiGo,Cochin
+Banglore,4483,Air Asia,Delhi
+Kolkata,9870,Vistara,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,3815,SpiceJet,Banglore
+Banglore,6860,IndiGo,New Delhi
+Kolkata,12121,Jet Airways,Banglore
+Delhi,5963,Jet Airways,Cochin
+Banglore,3625,SpiceJet,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,9646,Multiple carriers,Cochin
+Delhi,10152,Jet Airways,Cochin
+Delhi,7514,IndiGo,Cochin
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,13584,Jet Airways,Banglore
+Kolkata,11222,Air India,Banglore
+Chennai,3850,IndiGo,Kolkata
+Banglore,7608,Vistara,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7408,Multiple carriers,Cochin
+Chennai,3687,Vistara,Kolkata
+Delhi,11726,SpiceJet,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,12829,Air India,Banglore
+Delhi,6069,IndiGo,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Kolkata,8085,Vistara,Banglore
+Banglore,4878,Vistara,Delhi
+Banglore,4077,IndiGo,Delhi
+Kolkata,7605,IndiGo,Banglore
+Delhi,13014,Jet Airways,Cochin
+Delhi,11600,IndiGo,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Delhi,12497,Air India,Cochin
+Delhi,17024,Jet Airways,Cochin
+Chennai,6300,SpiceJet,Kolkata
+Delhi,15147,Multiple carriers,Cochin
+Delhi,6795,Multiple carriers,Cochin
+Mumbai,5755,IndiGo,Hyderabad
+Kolkata,10203,Air India,Banglore
+Delhi,14714,Jet Airways,Cochin
+Banglore,4545,IndiGo,New Delhi
+Kolkata,14781,Jet Airways,Banglore
+Banglore,11602,Air India,New Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,13029,Jet Airways,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Banglore,6961,Air India,Delhi
+Kolkata,6381,SpiceJet,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Delhi,11538,Jet Airways,Cochin
+Kolkata,8610,Vistara,Banglore
+Delhi,11552,Air India,Cochin
+Delhi,7408,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,10991,Air India,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Delhi,7480,Air India,Cochin
+Banglore,6351,IndiGo,New Delhi
+Delhi,7153,Multiple carriers,Cochin
+Kolkata,4409,Air Asia,Banglore
+Kolkata,7228,IndiGo,Banglore
+Delhi,11667,Multiple carriers,Cochin
+Kolkata,4649,SpiceJet,Banglore
+Kolkata,12592,Air India,Banglore
+Delhi,11789,Multiple carriers,Cochin
+Chennai,4667,Air India,Kolkata
+Kolkata,9719,Air Asia,Banglore
+Delhi,6902,Air India,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,11522,Air India,Banglore
+Banglore,6121,Air India,Delhi
+Kolkata,8610,Vistara,Banglore
+Kolkata,5620,Air Asia,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,7005,Multiple carriers,Cochin
+Delhi,15129,Jet Airways,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,10197,Multiple carriers,Cochin
+Delhi,10667,Multiple carriers,Cochin
+Kolkata,11160,IndiGo,Banglore
+Delhi,12488,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,9968,Air India,Cochin
+Banglore,5198,Jet Airways,Delhi
+Kolkata,8586,Jet Airways,Banglore
+Chennai,4332,IndiGo,Kolkata
+Kolkata,5069,IndiGo,Banglore
+Banglore,4544,Jet Airways,Delhi
+Delhi,14973,Multiple carriers,Cochin
+Banglore,13387,Air India,New Delhi
+Banglore,3625,SpiceJet,Delhi
+Kolkata,10703,Jet Airways,Banglore
+Kolkata,7615,IndiGo,Banglore
+Banglore,4823,IndiGo,Delhi
+Banglore,16736,Jet Airways,New Delhi
+Kolkata,9663,Jet Airways,Banglore
+Delhi,9205,Multiple carriers,Cochin
+Delhi,15554,Jet Airways,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,5510,Air India,Banglore
+Delhi,8266,Multiple carriers,Cochin
+Mumbai,3175,IndiGo,Hyderabad
+Delhi,4760,SpiceJet,Cochin
+Delhi,7740,Multiple carriers,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Delhi,11410,Air Asia,Cochin
+Kolkata,12681,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,10368,Jet Airways,Cochin
+Kolkata,12324,Air India,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Delhi,13014,Jet Airways,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,12373,Jet Airways,Cochin
+Banglore,13817,Jet Airways,New Delhi
+Banglore,4823,IndiGo,Delhi
+Delhi,9412,Jet Airways,Cochin
+Delhi,10231,Air India,Cochin
+Banglore,7229,Jet Airways,Delhi
+Banglore,4273,SpiceJet,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7164,IndiGo,Cochin
+Banglore,6478,Jet Airways,Delhi
+Banglore,5198,Jet Airways,Delhi
+Banglore,4319,SpiceJet,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,6741,Vistara,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Banglore,26092,Air India,New Delhi
+Delhi,11753,Air India,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Kolkata,8610,Vistara,Banglore
+Kolkata,13626,Jet Airways,Banglore
+Delhi,10368,Jet Airways,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Kolkata,12692,Jet Airways,Banglore
+Banglore,10067,IndiGo,New Delhi
+Delhi,4959,GoAir,Cochin
+Banglore,19372,Air India,New Delhi
+Mumbai,3100,Air India,Hyderabad
+Delhi,8405,Multiple carriers,Cochin
+Delhi,6943,Multiple carriers,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Mumbai,2017,SpiceJet,Hyderabad
+Kolkata,9187,Vistara,Banglore
+Kolkata,13941,Jet Airways,Banglore
+Delhi,8938,Jet Airways,Cochin
+Banglore,4319,SpiceJet,Delhi
+Banglore,3573,SpiceJet,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Delhi,7202,Jet Airways,Cochin
+Kolkata,9187,Vistara,Banglore
+Delhi,6976,GoAir,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,10588,Jet Airways,Cochin
+Delhi,9181,Air India,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,4886,Jet Airways,Cochin
+Delhi,8470,IndiGo,Cochin
+Kolkata,14960,Air India,Banglore
+Kolkata,3873,SpiceJet,Banglore
+Delhi,11911,Air India,Cochin
+Delhi,8907,Air India,Cochin
+Chennai,3859,SpiceJet,Kolkata
+Kolkata,3807,Air Asia,Banglore
+Kolkata,4384,Air Asia,Banglore
+Delhi,11622,Multiple carriers,Cochin
+Banglore,4563,Vistara,New Delhi
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,4145,Air India,Banglore
+Kolkata,10031,Jet Airways,Banglore
+Banglore,11628,Air India,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Delhi,6216,Vistara,Cochin
+Delhi,16294,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,7038,Multiple carriers,Cochin
+Banglore,7294,SpiceJet,New Delhi
+Kolkata,3873,SpiceJet,Banglore
+Mumbai,3100,Air India,Hyderabad
+Delhi,12507,Multiple carriers,Cochin
+Delhi,6152,Air Asia,Cochin
+Kolkata,8030,Air India,Banglore
+Banglore,5769,Jet Airways,Delhi
+Kolkata,4804,IndiGo,Banglore
+Delhi,8372,Air India,Cochin
+Banglore,8578,Jet Airways,New Delhi
+Delhi,11228,Air India,Cochin
+Kolkata,13227,Air India,Banglore
+Banglore,8855,IndiGo,New Delhi
+Delhi,12192,Multiple carriers,Cochin
+Delhi,12819,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,18260,Multiple carriers,Cochin
+Banglore,5228,Air India,Delhi
+Delhi,14300,Jet Airways,Cochin
+Kolkata,10151,Air India,Banglore
+Kolkata,5699,IndiGo,Banglore
+Kolkata,9187,Vistara,Banglore
+Kolkata,8452,Vistara,Banglore
+Delhi,13961,Multiple carriers,Cochin
+Banglore,5769,Jet Airways,Delhi
+Delhi,10877,Multiple carriers,Cochin
+Banglore,4591,IndiGo,Delhi
+Kolkata,17732,Air India,Banglore
+Delhi,12373,Jet Airways,Cochin
+Kolkata,3807,Air Asia,Banglore
+Kolkata,9555,Vistara,Banglore
+Banglore,4483,Air Asia,Delhi
+Kolkata,14781,Jet Airways,Banglore
+Delhi,13292,Jet Airways,Cochin
+Delhi,12373,Jet Airways,Cochin
+Delhi,5530,IndiGo,Cochin
+Delhi,7081,IndiGo,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,9316,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,8542,IndiGo,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,12940,Air India,Cochin
+Kolkata,13374,Jet Airways,Banglore
+Delhi,13062,Multiple carriers,Cochin
+Delhi,13014,Jet Airways,Cochin
+Banglore,8541,Jet Airways,Delhi
+Kolkata,11134,Jet Airways,Banglore
+Banglore,7832,Jet Airways,New Delhi
+Delhi,8888,Multiple carriers,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,17267,Multiple carriers,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Banglore,12123,Vistara,New Delhi
+Delhi,8073,Multiple carriers,Cochin
+Banglore,4991,SpiceJet,Delhi
+Banglore,3419,GoAir,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,3807,Air Asia,Banglore
+Mumbai,5755,IndiGo,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,13039,Air India,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Chennai,6297,IndiGo,Kolkata
+Mumbai,3210,Jet Airways,Hyderabad
+Delhi,15147,Multiple carriers,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,13882,Jet Airways,Cochin
+Kolkata,8366,Air India,Banglore
+Banglore,9134,Jet Airways,New Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,5006,Air India,Banglore
+Delhi,7480,Air India,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Kolkata,5224,IndiGo,Banglore
+Kolkata,4384,Air Asia,Banglore
+Delhi,13377,Multiple carriers,Cochin
+Delhi,8837,Multiple carriers,Cochin
+Delhi,16352,Air India,Cochin
+Delhi,10441,Air India,Cochin
+Chennai,3597,IndiGo,Kolkata
+Kolkata,3807,Air Asia,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Banglore,4668,Vistara,Delhi
+Delhi,15129,Jet Airways,Cochin
+Delhi,17057,Multiple carriers,Cochin
+Delhi,8372,Air India,Cochin
+Kolkata,5515,SpiceJet,Banglore
+Kolkata,8355,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,13377,Multiple carriers,Cochin
+Delhi,15554,Jet Airways,Cochin
+Kolkata,5224,IndiGo,Banglore
+Delhi,6069,IndiGo,Cochin
+Delhi,12373,Jet Airways,Cochin
+Kolkata,6959,Jet Airways,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Delhi,8669,Air India,Cochin
+Delhi,13014,Jet Airways,Cochin
+Kolkata,13731,Jet Airways,Banglore
+Delhi,7888,Multiple carriers,Cochin
+Kolkata,12942,Vistara,Banglore
+Mumbai,12395,Vistara,Hyderabad
+Kolkata,14571,Jet Airways,Banglore
+Banglore,4591,IndiGo,Delhi
+Kolkata,12592,Air India,Banglore
+Kolkata,4804,IndiGo,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Delhi,14851,Air India,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Banglore,31825,Jet Airways,New Delhi
+Delhi,14237,Jet Airways,Cochin
+Kolkata,5069,IndiGo,Banglore
+Delhi,16079,Jet Airways,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Kolkata,10808,Air India,Banglore
+Delhi,11446,Multiple carriers,Cochin
+Mumbai,3100,Air India,Hyderabad
+Kolkata,6484,GoAir,Banglore
+Mumbai,4049,IndiGo,Hyderabad
+Banglore,3873,SpiceJet,New Delhi
+Banglore,7280,IndiGo,New Delhi
+Mumbai,3625,Air India,Hyderabad
+Banglore,3919,SpiceJet,Delhi
+Delhi,15554,Jet Airways,Cochin
+Chennai,3850,IndiGo,Kolkata
+Delhi,15129,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Banglore,4823,IndiGo,Delhi
+Banglore,4823,IndiGo,Delhi
+Kolkata,11682,Vistara,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,6818,IndiGo,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,9345,Vistara,Banglore
+Delhi,6938,IndiGo,Cochin
+Delhi,10368,Jet Airways,Cochin
+Delhi,11753,Air India,Cochin
+Delhi,12488,Air India,Cochin
+Kolkata,9899,Jet Airways,Banglore
+Delhi,11622,Multiple carriers,Cochin
+Kolkata,3847,SpiceJet,Banglore
+Delhi,16079,Jet Airways,Cochin
+Banglore,6478,Jet Airways,Delhi
+Delhi,5201,Air India,Cochin
+Kolkata,4409,Air Asia,Banglore
+Banglore,17261,Jet Airways,New Delhi
+Banglore,4878,Vistara,Delhi
+Banglore,3573,SpiceJet,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,5201,Air India,Cochin
+Delhi,14533,Multiple carriers,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Chennai,3543,SpiceJet,Kolkata
+Delhi,7215,Multiple carriers,Cochin
+Delhi,11999,Multiple carriers,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Banglore,13817,Jet Airways,New Delhi
+Kolkata,4107,Air Asia,Banglore
+Delhi,8073,Multiple carriers,Cochin
+Mumbai,2227,IndiGo,Hyderabad
+Kolkata,10539,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,3925,SpiceJet,New Delhi
+Mumbai,3210,Jet Airways,Hyderabad
+Banglore,8016,Jet Airways,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Chennai,3597,IndiGo,Kolkata
+Delhi,14086,Multiple carriers,Cochin
+Banglore,3749,IndiGo,Delhi
+Banglore,7229,Jet Airways,Delhi
+Delhi,15603,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,8040,Jet Airways,Hyderabad
+Kolkata,13941,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Kolkata,7927,Vistara,Banglore
+Banglore,4030,Jet Airways,Delhi
+Delhi,8285,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,4148,IndiGo,Banglore
+Delhi,6496,IndiGo,Cochin
+Kolkata,4148,IndiGo,Banglore
+Kolkata,13339,Jet Airways,Banglore
+Delhi,13882,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Banglore,11087,Jet Airways,New Delhi
+Delhi,15318,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,11573,Multiple carriers,Cochin
+Banglore,4668,Vistara,Delhi
+Banglore,13576,Air India,New Delhi
+Banglore,15434,Air India,New Delhi
+Banglore,5403,Vistara,Delhi
+Delhi,16914,Jet Airways,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Banglore,4544,Jet Airways,Delhi
+Kolkata,9416,Air India,Banglore
+Kolkata,8662,Vistara,Banglore
+Delhi,9194,Air India,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,11465,IndiGo,Banglore
+Delhi,8907,Air India,Cochin
+Delhi,8770,Air India,Cochin
+Delhi,12242,Jet Airways,Cochin
+Delhi,12192,Multiple carriers,Cochin
+Kolkata,8505,Vistara,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,8614,Multiple carriers,Cochin
+Delhi,13292,Jet Airways,Cochin
+Delhi,7740,Multiple carriers,Cochin
+Delhi,8854,IndiGo,Cochin
+Delhi,7682,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Banglore,4668,Vistara,Delhi
+Delhi,5797,Multiple carriers,Cochin
+Delhi,4729,Air India,Cochin
+Delhi,7888,Multiple carriers,Cochin
+Kolkata,5069,IndiGo,Banglore
+Delhi,9128,Air India,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,7952,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,13882,Jet Airways,Cochin
+Banglore,4591,IndiGo,Delhi
+Mumbai,16172,Air India,Hyderabad
+Banglore,4591,IndiGo,Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Delhi,6673,Multiple carriers,Cochin
+Delhi,11150,Jet Airways,Cochin
+Delhi,13591,Air India,Cochin
+Banglore,4077,IndiGo,Delhi
+Delhi,12927,Multiple carriers,Cochin
+Delhi,16274,Jet Airways,Cochin
+Banglore,4668,Vistara,Delhi
+Delhi,12898,Jet Airways,Cochin
+Mumbai,11678,Air India,Hyderabad
+Delhi,5775,IndiGo,Cochin
+Kolkata,5515,SpiceJet,Banglore
+Banglore,13555,Jet Airways,New Delhi
+Kolkata,14571,Jet Airways,Banglore
+Mumbai,2227,SpiceJet,Hyderabad
+Banglore,6961,Air India,Delhi
+Delhi,15704,Air India,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,14714,Jet Airways,Cochin
+Delhi,9296,Jet Airways,Cochin
+Delhi,10197,Multiple carriers,Cochin
+Delhi,8372,Air India,Cochin
+Delhi,6741,Vistara,Cochin
+Chennai,6297,IndiGo,Kolkata
+Kolkata,13626,Jet Airways,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,6426,IndiGo,Cochin
+Delhi,20904,Jet Airways,Cochin
+Delhi,6451,Air Asia,Cochin
+Banglore,12704,Air India,New Delhi
+Kolkata,13067,Jet Airways,Banglore
+Banglore,7229,Jet Airways,Delhi
+Delhi,12347,Jet Airways,Cochin
+Delhi,17057,Multiple carriers,Cochin
+Kolkata,8366,Air India,Banglore
+Delhi,15078,Multiple carriers,Cochin
+Kolkata,7870,Air Asia,Banglore
+Mumbai,3603,IndiGo,Hyderabad
+Kolkata,11936,Air India,Banglore
+Delhi,8925,Multiple carriers,Cochin
+Delhi,6934,Air India,Cochin
+Delhi,6542,Jet Airways,Cochin
+Kolkata,4778,IndiGo,Banglore
+Kolkata,4804,IndiGo,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,16108,Multiple carriers,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Banglore,3919,SpiceJet,Delhi
+Delhi,15136,Multiple carriers,Cochin
+Kolkata,9345,Vistara,Banglore
+Delhi,12327,Multiple carriers,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Delhi,13039,Air India,Cochin
+Delhi,11848,Jet Airways,Cochin
+Delhi,16079,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,8505,Vistara,Banglore
+Kolkata,11774,Air India,Banglore
+Banglore,5769,Jet Airways,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Chennai,3597,SpiceJet,Kolkata
+Delhi,16497,Multiple carriers,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Mumbai,3100,Air India,Hyderabad
+Delhi,14714,Jet Airways,Cochin
+Mumbai,8853,IndiGo,Hyderabad
+Delhi,6582,IndiGo,Cochin
+Banglore,4668,Vistara,Delhi
+Kolkata,14571,Jet Airways,Banglore
+Delhi,13843,Jet Airways,Cochin
+Delhi,7354,Multiple carriers,Cochin
+Kolkata,4804,IndiGo,Banglore
+Chennai,5277,IndiGo,Kolkata
+Delhi,5998,Air India,Cochin
+Banglore,4591,IndiGo,Delhi
+Chennai,3597,IndiGo,Kolkata
+Mumbai,5678,Jet Airways,Hyderabad
+Chennai,3850,IndiGo,Kolkata
+Mumbai,2017,SpiceJet,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,8603,Air India,Cochin
+Delhi,14153,Multiple carriers,Cochin
+Kolkata,8066,Jet Airways,Banglore
+Delhi,7695,Multiple carriers,Cochin
+Delhi,8488,SpiceJet,Cochin
+Banglore,4340,GoAir,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Banglore,11087,Jet Airways,New Delhi
+Kolkata,13759,Jet Airways,Banglore
+Delhi,16079,Jet Airways,Cochin
+Delhi,12717,Multiple carriers,Cochin
+Mumbai,4995,Jet Airways,Hyderabad
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,7826,Jet Airways,Banglore
+Kolkata,7980,Vistara,Banglore
+Delhi,9486,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Chennai,6482,IndiGo,Kolkata
+Delhi,6628,IndiGo,Cochin
+Kolkata,7452,Air India,Banglore
+Delhi,13882,Jet Airways,Cochin
+Delhi,8099,Multiple carriers,Cochin
+Banglore,4878,Vistara,Delhi
+Kolkata,5170,IndiGo,Banglore
+Banglore,6315,SpiceJet,New Delhi
+Chennai,7295,IndiGo,Kolkata
+Delhi,9794,Multiple carriers,Cochin
+Delhi,8834,Jet Airways,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Delhi,12615,Multiple carriers,Cochin
+Banglore,7240,Vistara,New Delhi
+Banglore,8016,Jet Airways,Delhi
+Banglore,4878,Vistara,Delhi
+Delhi,13292,Jet Airways,Cochin
+Banglore,11707,Air India,New Delhi
+Delhi,6147,IndiGo,Cochin
+Delhi,6093,IndiGo,Cochin
+Kolkata,12681,Jet Airways,Banglore
+Banglore,3311,SpiceJet,Delhi
+Mumbai,14260,Air India,Hyderabad
+Delhi,13591,Air India,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,13538,Air India,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Banglore,5575,SpiceJet,New Delhi
+Kolkata,14178,Jet Airways,Banglore
+Chennai,7082,Air India,Kolkata
+Banglore,4319,SpiceJet,Delhi
+Delhi,20747,Jet Airways,Cochin
+Kolkata,13759,Jet Airways,Banglore
+Delhi,9181,Jet Airways,Cochin
+Delhi,17024,Jet Airways,Cochin
+Delhi,5298,IndiGo,Cochin
+Kolkata,13364,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,13941,Jet Airways,Banglore
+Delhi,10919,Jet Airways,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Delhi,6790,IndiGo,Cochin
+Mumbai,4392,IndiGo,Hyderabad
+Delhi,9653,Air India,Cochin
+Mumbai,2753,SpiceJet,Hyderabad
+Kolkata,6327,Air India,Banglore
+Delhi,11125,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,6752,Air Asia,Cochin
+Banglore,4423,IndiGo,Delhi
+Banglore,3383,Air Asia,Delhi
+Delhi,12121,Air India,Cochin
+Delhi,9021,Multiple carriers,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,11386,Air India,Cochin
+Banglore,14815,Jet Airways,New Delhi
+Delhi,13843,Jet Airways,Cochin
+Delhi,7191,IndiGo,Cochin
+Kolkata,6251,SpiceJet,Banglore
+Delhi,9412,Jet Airways,Cochin
+Kolkata,3815,SpiceJet,Banglore
+Mumbai,3100,Air India,Hyderabad
+Delhi,6216,Vistara,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Banglore,5694,IndiGo,New Delhi
+Kolkata,15107,Air India,Banglore
+Delhi,11260,Air India,Cochin
+Delhi,9929,Air India,Cochin
+Delhi,5642,Air India,Cochin
+Delhi,15078,Multiple carriers,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Kolkata,16057,Air India,Banglore
+Banglore,12284,Jet Airways,New Delhi
+Mumbai,5678,Jet Airways,Hyderabad
+Delhi,17703,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,5562,Air India,Banglore
+Delhi,13790,IndiGo,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,11264,Multiple carriers,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,6416,IndiGo,Cochin
+Delhi,7725,IndiGo,Cochin
+Delhi,13376,Jet Airways,Cochin
+Kolkata,14231,Jet Airways,Banglore
+Delhi,19828,Jet Airways,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Banglore,25913,Air India,New Delhi
+Delhi,16079,Jet Airways,Cochin
+Mumbai,4937,Air India,Hyderabad
+Delhi,13039,Air India,Cochin
+Kolkata,9314,Jet Airways,Banglore
+Delhi,4957,SpiceJet,Cochin
+Delhi,14973,Multiple carriers,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,5224,IndiGo,Banglore
+Delhi,11622,Multiple carriers,Cochin
+Banglore,3419,GoAir,Delhi
+Delhi,13344,Jet Airways,Cochin
+Delhi,6316,IndiGo,Cochin
+Mumbai,4392,IndiGo,Hyderabad
+Delhi,16704,Jet Airways,Cochin
+Kolkata,8529,Jet Airways,Banglore
+Delhi,14300,Jet Airways,Cochin
+Delhi,7198,Multiple carriers,Cochin
+Delhi,14300,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Banglore,4030,Jet Airways,Delhi
+Delhi,16079,Jet Airways,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,6842,IndiGo,Cochin
+Banglore,6138,Vistara,New Delhi
+Kolkata,12576,Jet Airways,Banglore
+Kolkata,13067,Jet Airways,Banglore
+Kolkata,9358,Jet Airways,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Banglore,5176,Air India,Delhi
+Delhi,7480,Air India,Cochin
+Kolkata,12723,Air India,Banglore
+Kolkata,5793,Air India,Banglore
+Delhi,14848,Multiple carriers,Cochin
+Delhi,10493,Air India,Cochin
+Kolkata,11467,Jet Airways,Banglore
+Delhi,9719,Air India,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,4862,IndiGo,Cochin
+Banglore,3971,SpiceJet,Delhi
+Banglore,7832,Jet Airways,New Delhi
+Banglore,3625,SpiceJet,Delhi
+Kolkata,8610,Vistara,Banglore
+Delhi,14486,Multiple carriers,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,13941,Jet Airways,Banglore
+Banglore,4823,IndiGo,Delhi
+Kolkata,12009,Air India,Banglore
+Chennai,3597,SpiceJet,Kolkata
+Delhi,21226,Multiple carriers,Cochin
+Delhi,10577,Jet Airways,Cochin
+Kolkata,5320,Air Asia,Banglore
+Banglore,6860,IndiGo,New Delhi
+Mumbai,1759,SpiceJet,Hyderabad
+Delhi,12242,Jet Airways,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Banglore,3502,Jet Airways,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,4174,IndiGo,Banglore
+Kolkata,5608,Jet Airways,Banglore
+Kolkata,9376,IndiGo,Banglore
+Kolkata,13584,Jet Airways,Banglore
+Delhi,7354,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,14388,Jet Airways,Banglore
+Kolkata,14781,Jet Airways,Banglore
+Delhi,9653,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,6674,IndiGo,Cochin
+Delhi,7663,IndiGo,Cochin
+Banglore,4319,SpiceJet,Delhi
+Delhi,12373,Jet Airways,Cochin
+Delhi,12242,Jet Airways,Cochin
+Delhi,16289,Jet Airways,Cochin
+Banglore,3419,GoAir,Delhi
+Kolkata,7851,Jet Airways,Banglore
+Banglore,12284,Jet Airways,New Delhi
+Delhi,6386,IndiGo,Cochin
+Delhi,15339,Jet Airways,Cochin
+Mumbai,2017,SpiceJet,Hyderabad
+Delhi,16274,Jet Airways,Cochin
+Delhi,5947,IndiGo,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,10368,Jet Airways,Cochin
+Delhi,8907,Air India,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Banglore,8588,Air India,New Delhi
+Banglore,7229,Jet Airways,Delhi
+Banglore,3943,IndiGo,Delhi
+Banglore,4483,Air Asia,Delhi
+Kolkata,10151,Air India,Banglore
+Banglore,3419,IndiGo,Delhi
+Delhi,13486,Air India,Cochin
+Kolkata,8610,Vistara,Banglore
+Banglore,3898,GoAir,Delhi
+Kolkata,15187,Air India,Banglore
+Delhi,10278,IndiGo,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,13344,Jet Airways,Cochin
+Banglore,5521,Air India,New Delhi
+Chennai,3597,IndiGo,Kolkata
+Banglore,11077,Air India,New Delhi
+Delhi,6673,Multiple carriers,Cochin
+Delhi,12392,Air India,Cochin
+Mumbai,10366,Air India,Hyderabad
+Delhi,10703,Air India,Cochin
+Delhi,7174,Air India,Cochin
+Banglore,11087,Jet Airways,New Delhi
+Banglore,3383,Air Asia,Delhi
+Kolkata,14960,Air India,Banglore
+Kolkata,11467,Jet Airways,Banglore
+Delhi,6673,Multiple carriers,Cochin
+Mumbai,3100,Air India,Hyderabad
+Banglore,16736,Jet Airways,New Delhi
+Delhi,5117,Air India,Cochin
+Delhi,11093,Jet Airways,Cochin
+Kolkata,6354,GoAir,Banglore
+Delhi,5674,Air India,Cochin
+Delhi,13029,Jet Airways,Cochin
+Delhi,12819,Jet Airways,Cochin
+Banglore,14143,Air India,New Delhi
+Banglore,5740,IndiGo,Delhi
+Banglore,7646,GoAir,New Delhi
+Delhi,13591,Air India,Cochin
+Mumbai,3100,Air India,Hyderabad
+Delhi,5406,Jet Airways,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Chennai,6297,IndiGo,Kolkata
+Banglore,7229,Jet Airways,Delhi
+Delhi,20694,Jet Airways,Cochin
+Banglore,4282,Air Asia,Delhi
+Delhi,13727,Multiple carriers,Cochin
+Delhi,8614,Multiple carriers,Cochin
+Delhi,7363,Multiple carriers,Cochin
+Delhi,11281,Air India,Cochin
+Banglore,4340,GoAir,Delhi
+Kolkata,4778,IndiGo,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,8018,Multiple carriers,Cochin
+Kolkata,4145,Air India,Banglore
+Mumbai,4784,IndiGo,Hyderabad
+Banglore,11707,Air India,New Delhi
+Kolkata,3815,SpiceJet,Banglore
+Banglore,21130,Air India,New Delhi
+Delhi,17024,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,12898,Jet Airways,Cochin
+Banglore,4284,IndiGo,Delhi
+Banglore,7229,Jet Airways,Delhi
+Banglore,6114,IndiGo,New Delhi
+Delhi,14848,Multiple carriers,Cochin
+Delhi,13611,IndiGo,Cochin
+Banglore,8016,Jet Airways,Delhi
+Kolkata,14571,Jet Airways,Banglore
+Delhi,10675,Jet Airways,Cochin
+Delhi,6794,IndiGo,Cochin
+Delhi,6540,Jet Airways,Cochin
+Banglore,7240,Vistara,New Delhi
+Delhi,8839,Air India,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Delhi,11596,Air India,Cochin
+Delhi,7199,Air India,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,12524,Multiple carriers,Cochin
+Delhi,10368,Jet Airways,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,5135,GoAir,Cochin
+Banglore,5626,Air India,New Delhi
+Delhi,15809,Air India,Cochin
+Delhi,6412,IndiGo,Cochin
+Delhi,18804,Jet Airways,Cochin
+Mumbai,2227,IndiGo,Hyderabad
+Delhi,6916,Multiple carriers,Cochin
+Mumbai,3100,Air India,Hyderabad
+Kolkata,14388,Jet Airways,Banglore
+Delhi,12327,Multiple carriers,Cochin
+Delhi,13014,Jet Airways,Cochin
+Banglore,5403,Vistara,Delhi
+Delhi,18228,Multiple carriers,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,13843,Jet Airways,Cochin
+Banglore,11690,SpiceJet,New Delhi
+Kolkata,8452,Vistara,Banglore
+Delhi,8372,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,14151,Jet Airways,Banglore
+Banglore,4544,Jet Airways,Delhi
+Kolkata,12692,Jet Airways,Banglore
+Delhi,17019,Jet Airways,Cochin
+Kolkata,6565,IndiGo,Banglore
+Delhi,5281,GoAir,Cochin
+Delhi,9646,Multiple carriers,Cochin
+Mumbai,3175,IndiGo,Hyderabad
+Delhi,9653,Air India,Cochin
+Delhi,14777,Air India,Cochin
+Delhi,7155,Multiple carriers,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Kolkata,4804,IndiGo,Banglore
+Delhi,9304,IndiGo,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,7060,IndiGo,Cochin
+Banglore,5228,Air India,Delhi
+Chennai,3597,SpiceJet,Kolkata
+Banglore,3971,SpiceJet,Delhi
+Delhi,13727,Multiple carriers,Cochin
+Kolkata,12121,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,8834,Jet Airways,Cochin
+Delhi,9838,Multiple carriers,Cochin
+Kolkata,4775,IndiGo,Banglore
+Banglore,4823,IndiGo,Delhi
+Kolkata,12723,Air India,Banglore
+Delhi,5883,IndiGo,Cochin
+Kolkata,9870,Vistara,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,6513,Multiple carriers,Cochin
+Kolkata,15532,Air India,Banglore
+Delhi,14714,Jet Airways,Cochin
+Kolkata,9187,Vistara,Banglore
+Delhi,7038,Multiple carriers,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Mumbai,9536,Jet Airways,Hyderabad
+Kolkata,14571,Jet Airways,Banglore
+Delhi,15812,Jet Airways,Cochin
+Delhi,8759,Air Asia,Cochin
+Kolkata,10151,Air India,Banglore
+Kolkata,4804,IndiGo,Banglore
+Delhi,6104,IndiGo,Cochin
+Kolkata,5510,Air India,Banglore
+Delhi,6027,IndiGo,Cochin
+Kolkata,4174,SpiceJet,Banglore
+Delhi,6794,IndiGo,Cochin
+Delhi,15428,Air India,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Delhi,6896,IndiGo,Cochin
+Banglore,6144,IndiGo,New Delhi
+Banglore,19225,Jet Airways,New Delhi
+Kolkata,13227,Air India,Banglore
+Delhi,11664,Jet Airways,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,7757,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,7618,Multiple carriers,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Banglore,4284,IndiGo,Delhi
+Delhi,7740,Multiple carriers,Cochin
+Banglore,3419,IndiGo,Delhi
+Kolkata,13941,Jet Airways,Banglore
+Kolkata,12723,Air India,Banglore
+Delhi,14300,Jet Airways,Cochin
+Banglore,6121,Air India,Delhi
+Delhi,17549,Jet Airways,Cochin
+Mumbai,1759,SpiceJet,Hyderabad
+Banglore,4423,IndiGo,Delhi
+Banglore,4544,Jet Airways,Delhi
+Delhi,12402,Multiple carriers,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Delhi,5117,Air India,Cochin
+Delhi,12898,Jet Airways,Cochin
+Kolkata,13941,Jet Airways,Banglore
+Banglore,4030,Jet Airways,Delhi
+Mumbai,17501,IndiGo,Hyderabad
+Kolkata,8529,Jet Airways,Banglore
+Delhi,8073,Multiple carriers,Cochin
+Delhi,11942,Air India,Cochin
+Delhi,11702,Jet Airways,Cochin
+Delhi,6442,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,10877,Multiple carriers,Cochin
+Kolkata,10151,Air India,Banglore
+Delhi,5201,Air India,Cochin
+Kolkata,13067,Jet Airways,Banglore
+Mumbai,2754,IndiGo,Hyderabad
+Kolkata,8366,Air India,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Banglore,4878,Vistara,Delhi
+Delhi,10231,Air India,Cochin
+Delhi,13292,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Delhi,5201,Air India,Cochin
+Delhi,10368,Jet Airways,Cochin
+Kolkata,8820,Vistara,Banglore
+Mumbai,4160,Jet Airways,Hyderabad
+Kolkata,8891,Air India,Banglore
+Kolkata,10539,Jet Airways,Banglore
+Banglore,3971,SpiceJet,Delhi
+Delhi,6093,IndiGo,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Delhi,7480,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,8907,Air India,Cochin
+Delhi,11789,Multiple carriers,Cochin
+Delhi,15135,Multiple carriers,Cochin
+Delhi,7887,Multiple carriers,Cochin
+Delhi,6818,IndiGo,Cochin
+Chennai,6482,IndiGo,Kolkata
+Delhi,7888,Multiple carriers,Cochin
+Kolkata,13759,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,13376,Jet Airways,Cochin
+Delhi,10197,Multiple carriers,Cochin
+Delhi,7997,Multiple carriers,Cochin
+Delhi,5117,Air India,Cochin
+Delhi,12373,Jet Airways,Cochin
+Delhi,6795,Multiple carriers,Cochin
+Banglore,7229,Jet Airways,Delhi
+Mumbai,2575,Air India,Hyderabad
+Kolkata,7662,Air India,Banglore
+Kolkata,8366,Air India,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Chennai,3540,IndiGo,Kolkata
+Delhi,16863,Multiple carriers,Cochin
+Banglore,6121,Air India,Delhi
+Banglore,8434,IndiGo,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Delhi,14441,Jet Airways,Cochin
+Banglore,3898,GoAir,Delhi
+Delhi,9483,Jet Airways,Cochin
+Banglore,4282,Air Asia,Delhi
+Banglore,6478,Jet Airways,Delhi
+Delhi,16809,Jet Airways,Cochin
+Delhi,16704,Jet Airways,Cochin
+Banglore,3898,GoAir,Delhi
+Banglore,11297,Jet Airways,New Delhi
+Kolkata,5224,IndiGo,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,14871,IndiGo,Cochin
+Delhi,7480,Air India,Cochin
+Kolkata,5224,IndiGo,Banglore
+Delhi,6093,Multiple carriers,Cochin
+Mumbai,2754,IndiGo,Hyderabad
+Mumbai,2227,IndiGo,Hyderabad
+Kolkata,14781,Jet Airways,Banglore
+Banglore,3898,GoAir,Delhi
+Kolkata,9397,Vistara,Banglore
+Kolkata,8452,Vistara,Banglore
+Banglore,4591,IndiGo,Delhi
+Kolkata,5930,IndiGo,Banglore
+Kolkata,10991,Air India,Banglore
+Kolkata,4622,SpiceJet,Banglore
+Delhi,14714,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,2228,Jet Airways,Hyderabad
+Kolkata,10703,Jet Airways,Banglore
+Banglore,5613,Vistara,Delhi
+Kolkata,13759,Jet Airways,Banglore
+Banglore,3943,IndiGo,Delhi
+Banglore,4944,IndiGo,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,8479,SpiceJet,Banglore
+Delhi,7514,IndiGo,Cochin
+Delhi,6934,Air India,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,8085,Multiple carriers,Cochin
+Delhi,7266,Vistara,Cochin
+Delhi,6493,IndiGo,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,7485,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,4878,Vistara,New Delhi
+Delhi,7198,Multiple carriers,Cochin
+Banglore,17261,Jet Airways,New Delhi
+Kolkata,13044,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Delhi,8614,Multiple carriers,Cochin
+Delhi,12032,Jet Airways,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Banglore,3419,GoAir,Delhi
+Delhi,6528,IndiGo,Cochin
+Banglore,5403,Vistara,New Delhi
+Delhi,9732,Jet Airways,Cochin
+Delhi,5761,IndiGo,Cochin
+Kolkata,12009,Air India,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Banglore,6144,Jet Airways,Delhi
+Banglore,3257,SpiceJet,Delhi
+Delhi,9021,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,13757,Air India,Hyderabad
+Delhi,5895,IndiGo,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Delhi,6587,Air India,Cochin
+Banglore,3311,SpiceJet,Delhi
+Delhi,6297,SpiceJet,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,4049,IndiGo,Hyderabad
+Banglore,6961,Air India,Delhi
+Chennai,3384,SpiceJet,Kolkata
+Delhi,13029,Jet Airways,Cochin
+Chennai,3859,SpiceJet,Kolkata
+Delhi,11732,Air India,Cochin
+Delhi,12524,Multiple carriers,Cochin
+Banglore,12284,Jet Airways,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,13344,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,14960,Air India,Banglore
+Delhi,13381,Air India,Cochin
+Delhi,15147,Multiple carriers,Cochin
+Kolkata,8586,Jet Airways,Banglore
+Delhi,7054,IndiGo,Cochin
+Kolkata,4082,Air Asia,Banglore
+Delhi,13029,Jet Airways,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Banglore,4943,Air India,New Delhi
+Banglore,7229,Jet Airways,Delhi
+Kolkata,8450,Air India,Banglore
+Delhi,15318,Jet Airways,Cochin
+Kolkata,4804,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,3175,IndiGo,Hyderabad
+Delhi,12646,Air India,Cochin
+Kolkata,7893,Air India,Banglore
+Banglore,7171,Air India,Delhi
+Delhi,13727,Multiple carriers,Cochin
+Delhi,5201,Air India,Cochin
+Delhi,9001,Multiple carriers,Cochin
+Banglore,3943,IndiGo,Delhi
+Delhi,10546,Multiple carriers,Cochin
+Delhi,15554,Jet Airways,Cochin
+Banglore,5228,Air India,Delhi
+Delhi,9404,Air India,Cochin
+Delhi,8601,Multiple carriers,Cochin
+Delhi,8888,Multiple carriers,Cochin
+Banglore,5088,Vistara,New Delhi
+Banglore,3943,IndiGo,Delhi
+Delhi,12373,Jet Airways,Cochin
+Delhi,8323,Multiple carriers,Cochin
+Delhi,15339,Jet Airways,Cochin
+Chennai,11982,Vistara,Kolkata
+Kolkata,8844,SpiceJet,Banglore
+Delhi,10262,Jet Airways,Cochin
+Chennai,3597,IndiGo,Kolkata
+Mumbai,5678,Jet Airways,Hyderabad
+Chennai,5277,IndiGo,Kolkata
+Banglore,4823,IndiGo,Delhi
+Delhi,8049,IndiGo,Cochin
+Chennai,3543,SpiceJet,Kolkata
+Delhi,10262,Jet Airways,Cochin
+Delhi,10703,Air India,Cochin
+Delhi,6496,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,12032,Jet Airways,Cochin
+Delhi,6741,Vistara,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,3841,SpiceJet,Banglore
+Delhi,15288,Multiple carriers,Cochin
+Mumbai,2050,Air India,Hyderabad
+Chennai,4842,Vistara,Kolkata
+Delhi,6643,Jet Airways,Cochin
+Delhi,9581,IndiGo,Cochin
+Kolkata,4804,IndiGo,Banglore
+Banglore,7832,Jet Airways,New Delhi
+Delhi,11667,Multiple carriers,Cochin
+Delhi,6442,IndiGo,Cochin
+Delhi,15129,Jet Airways,Cochin
+Banglore,4544,Jet Airways,Delhi
+Kolkata,9663,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Mumbai,3100,Air India,Hyderabad
+Kolkata,9663,Jet Airways,Banglore
+Delhi,5761,IndiGo,Cochin
+Mumbai,3100,Air India,Hyderabad
+Kolkata,13626,Jet Airways,Banglore
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,8529,Jet Airways,Banglore
+Delhi,5201,Air India,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Banglore,4483,Air Asia,Delhi
+Kolkata,4174,IndiGo,Banglore
+Delhi,15544,Jet Airways,Cochin
+Delhi,5601,IndiGo,Cochin
+Banglore,3419,IndiGo,Delhi
+Delhi,6451,Air Asia,Cochin
+Kolkata,12592,Air India,Banglore
+Banglore,6961,Air India,Delhi
+Kolkata,4174,SpiceJet,Banglore
+Kolkata,8824,Jet Airways,Banglore
+Delhi,7947,SpiceJet,Cochin
+Delhi,13587,Multiple carriers,Cochin
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,4778,IndiGo,Banglore
+Delhi,18275,Multiple carriers,Cochin
+Chennai,3540,IndiGo,Kolkata
+Delhi,6442,IndiGo,Cochin
+Kolkata,4145,Air India,Banglore
+Kolkata,5644,IndiGo,Banglore
+Kolkata,5224,IndiGo,Banglore
+Delhi,5963,Jet Airways,Cochin
+Delhi,11264,Multiple carriers,Cochin
+Delhi,10188,GoAir,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7166,IndiGo,New Delhi
+Banglore,13817,Jet Airways,New Delhi
+Delhi,12373,Jet Airways,Cochin
+Banglore,25735,Jet Airways,New Delhi
+Banglore,14815,Jet Airways,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,7468,Air India,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,12819,Jet Airways,Cochin
+Chennai,7295,IndiGo,Kolkata
+Banglore,7229,Jet Airways,Delhi
+Delhi,6853,Air Asia,Cochin
+Kolkata,9663,Jet Airways,Banglore
+Kolkata,7064,Jet Airways,Banglore
+Delhi,8372,Air India,Cochin
+Mumbai,1965,SpiceJet,Hyderabad
+Kolkata,16932,Vistara,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Delhi,15812,Jet Airways,Cochin
+Banglore,10924,Air India,New Delhi
+Delhi,6934,Air India,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,13843,Jet Airways,Cochin
+Delhi,9315,Multiple carriers,Cochin
+Delhi,8266,Multiple carriers,Cochin
+Kolkata,14231,Jet Airways,Banglore
+Banglore,5048,GoAir,Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,12537,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Kolkata,9736,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Banglore,13817,Jet Airways,New Delhi
+Banglore,5048,GoAir,Delhi
+Mumbai,8040,Jet Airways,Hyderabad
+Delhi,7354,Multiple carriers,Cochin
+Delhi,7563,Multiple carriers,Cochin
+Delhi,7725,IndiGo,Cochin
+Delhi,7740,Multiple carriers,Cochin
+Kolkata,13532,Air India,Banglore
+Kolkata,6565,IndiGo,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,3841,SpiceJet,Banglore
+Delhi,11200,Multiple carriers,Cochin
+Kolkata,12009,Air India,Banglore
+Delhi,8372,Air India,Cochin
+Delhi,13591,Air India,Cochin
+Mumbai,12395,Vistara,Hyderabad
+Chennai,7298,SpiceJet,Kolkata
+Delhi,12214,IndiGo,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Delhi,12970,Air India,Cochin
+Kolkata,14781,Jet Airways,Banglore
+Banglore,4878,Vistara,Delhi
+Chennai,3597,SpiceJet,Kolkata
+Kolkata,6810,Air Asia,Banglore
+Chennai,3687,Vistara,Kolkata
+Delhi,6482,Air India,Cochin
+Mumbai,19595,Jet Airways,Hyderabad
+Delhi,6147,IndiGo,Cochin
+Kolkata,10953,Jet Airways,Banglore
+Kolkata,3873,SpiceJet,Banglore
+Banglore,14815,Jet Airways,New Delhi
+Delhi,10678,Multiple carriers,Cochin
+Delhi,14053,Jet Airways,Cochin
+Kolkata,10539,Jet Airways,Banglore
+Banglore,16946,Jet Airways,New Delhi
+Delhi,7673,IndiGo,Cochin
+Banglore,4441,Air India,New Delhi
+Banglore,4544,Jet Airways,Delhi
+Kolkata,4804,IndiGo,Banglore
+Delhi,5406,Jet Airways,Cochin
+Mumbai,3100,Air India,Hyderabad
+Delhi,11150,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Mumbai,1965,SpiceJet,Hyderabad
+Delhi,10262,Jet Airways,Cochin
+Delhi,6674,IndiGo,Cochin
+Delhi,15764,Jet Airways,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Kolkata,5069,IndiGo,Banglore
+Delhi,11789,Multiple carriers,Cochin
+Kolkata,15164,Air India,Banglore
+Delhi,6094,Air India,Cochin
+Banglore,4885,SpiceJet,Delhi
+Banglore,3383,Air Asia,Delhi
+Delhi,6673,Multiple carriers,Cochin
+Banglore,4544,Jet Airways,Delhi
+Delhi,8367,Jet Airways,Cochin
+Banglore,3898,GoAir,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Delhi,12327,Multiple carriers,Cochin
+Delhi,6356,SpiceJet,Cochin
+Banglore,5228,Air India,Delhi
+Banglore,10835,Air India,New Delhi
+Banglore,3943,IndiGo,Delhi
+Delhi,14714,Jet Airways,Cochin
+Kolkata,11883,Air India,Banglore
+Kolkata,8610,Vistara,Banglore
+Delhi,6513,Multiple carriers,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,10861,Air India,Cochin
+Mumbai,4049,IndiGo,Hyderabad
+Banglore,13555,Jet Airways,New Delhi
+Delhi,16079,Jet Airways,Cochin
+Delhi,7673,IndiGo,Cochin
+Delhi,10161,Multiple carriers Premium economy,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Banglore,3311,SpiceJet,Delhi
+Delhi,13611,IndiGo,Cochin
+Delhi,11858,Air India,Cochin
+Delhi,9316,Multiple carriers,Cochin
+Banglore,4823,IndiGo,Delhi
+Kolkata,13941,Jet Airways,Banglore
+Delhi,13029,Jet Airways,Cochin
+Kolkata,3873,SpiceJet,Banglore
+Banglore,4591,IndiGo,Delhi
+Mumbai,12395,Vistara,Hyderabad
+Mumbai,3603,IndiGo,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,13244,Jet Airways,Cochin
+Kolkata,6785,Air Asia,Banglore
+Mumbai,3100,Air India,Hyderabad
+Delhi,7198,Multiple carriers,Cochin
+Delhi,13014,Jet Airways,Cochin
+Delhi,20416,Air India,Cochin
+Delhi,10441,Air India,Cochin
+Banglore,11528,Air India,New Delhi
+Kolkata,14083,Air India,Banglore
+Chennai,3597,IndiGo,Kolkata
+Kolkata,7662,Air India,Banglore
+Banglore,4823,IndiGo,Delhi
+Delhi,10703,Air India,Cochin
+Mumbai,8040,Jet Airways,Hyderabad
+Banglore,4668,Vistara,Delhi
+Delhi,6304,Air India,Cochin
+Mumbai,14219,Air India,Hyderabad
+Kolkata,3841,SpiceJet,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Kolkata,12093,Air India,Banglore
+Delhi,5899,SpiceJet,Cochin
+Mumbai,3100,Air India,Hyderabad
+Banglore,5438,Air India,Delhi
+Banglore,5780,IndiGo,Delhi
+Kolkata,11668,Air India,Banglore
+Banglore,11934,IndiGo,New Delhi
+Delhi,16263,Jet Airways,Cochin
+Delhi,14871,IndiGo,Cochin
+Banglore,3573,SpiceJet,Delhi
+Delhi,12497,Air India,Cochin
+Delhi,5411,Air India,Cochin
+Delhi,6600,IndiGo,Cochin
+Kolkata,11160,IndiGo,Banglore
+Mumbai,22950,Jet Airways,Hyderabad
+Kolkata,4649,SpiceJet,Banglore
+Delhi,15129,Jet Airways,Cochin
+Delhi,8626,IndiGo,Cochin
+Delhi,17234,Jet Airways,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Mumbai,3100,Air India,Hyderabad
+Kolkata,9314,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,13882,Jet Airways,Cochin
+Delhi,16274,Jet Airways,Cochin
+Delhi,15135,Multiple carriers,Cochin
+Banglore,6144,IndiGo,New Delhi
+Delhi,9483,Jet Airways,Cochin
+Delhi,14431,Air India,Cochin
+Delhi,6093,Multiple carriers,Cochin
+Delhi,7888,Multiple carriers,Cochin
+Delhi,7503,IndiGo,Cochin
+Kolkata,6117,Air India,Banglore
+Delhi,17024,Jet Airways,Cochin
+Kolkata,12681,Jet Airways,Banglore
+Delhi,10678,Multiple carriers,Cochin
+Kolkata,13759,Jet Airways,Banglore
+Mumbai,2017,SpiceJet,Hyderabad
+Banglore,4885,SpiceJet,Delhi
+Delhi,10786,Multiple carriers,Cochin
+Mumbai,12080,Vistara,Hyderabad
+Kolkata,4804,IndiGo,Banglore
+Delhi,6587,Air India,Cochin
+Delhi,8728,Jet Airways,Cochin
+Delhi,7452,Air Asia,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,8310,Multiple carriers,Cochin
+Banglore,5403,Vistara,Delhi
+Delhi,13376,Jet Airways,Cochin
+Delhi,10877,Multiple carriers,Cochin
+Banglore,14815,Jet Airways,New Delhi
+Delhi,6558,IndiGo,Cochin
+Delhi,14067,Multiple carriers,Cochin
+Delhi,9627,Multiple carriers,Cochin
+Delhi,14714,Jet Airways,Cochin
+Delhi,5000,IndiGo,Cochin
+Delhi,9845,Multiple carriers Premium economy,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Delhi,7048,IndiGo,Cochin
+Kolkata,12692,Jet Airways,Banglore
+Delhi,13843,Jet Airways,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Mumbai,4049,IndiGo,Hyderabad
+Delhi,12242,Jet Airways,Cochin
+Delhi,10262,Jet Airways,Cochin
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,4174,SpiceJet,Banglore
+Delhi,11264,Multiple carriers,Cochin
+Kolkata,4174,IndiGo,Banglore
+Chennai,3540,IndiGo,Kolkata
+Kolkata,9345,Vistara,Banglore
+Delhi,9653,Air India,Cochin
+Mumbai,3342,IndiGo,Hyderabad
+Delhi,8073,Multiple carriers,Cochin
+Kolkata,7064,Jet Airways,Banglore
+Delhi,13376,Jet Airways,Cochin
+Delhi,15135,Multiple carriers,Cochin
+Kolkata,10413,Air India,Banglore
+Kolkata,9187,Vistara,Banglore
+Delhi,13292,Jet Airways,Cochin
+Delhi,6674,IndiGo,Cochin
+Delhi,8330,IndiGo,Cochin
+Delhi,11200,Multiple carriers,Cochin
+Delhi,10262,Jet Airways,Cochin
+Delhi,6216,Vistara,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,11134,Jet Airways,Banglore
+Chennai,5277,IndiGo,Kolkata
+Delhi,14300,Jet Airways,Cochin
+Banglore,17471,Jet Airways,New Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,5469,SpiceJet,New Delhi
+Delhi,10262,Jet Airways,Cochin
+Delhi,7185,SpiceJet,Cochin
+Kolkata,3807,Air Asia,Banglore
+Delhi,14714,Jet Airways,Cochin
+Kolkata,8610,Vistara,Banglore
+Delhi,17234,Jet Airways,Cochin
+Delhi,15629,Multiple carriers,Cochin
+Delhi,6128,Multiple carriers,Cochin
+Delhi,16289,Jet Airways,Cochin
+Delhi,15129,Jet Airways,Cochin
+Banglore,7832,Jet Airways,New Delhi
+Banglore,22270,Jet Airways,New Delhi
+Kolkata,11467,Jet Airways,Banglore
+Mumbai,4392,IndiGo,Hyderabad
+Kolkata,4491,SpiceJet,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Delhi,5883,IndiGo,Cochin
+Delhi,14777,Air India,Cochin
+Kolkata,5162,Air Asia,Banglore
+Kolkata,4804,IndiGo,Banglore
+Kolkata,8529,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Kolkata,3873,SpiceJet,Banglore
+Kolkata,4804,IndiGo,Banglore
+Mumbai,5678,Jet Airways,Hyderabad
+Kolkata,12681,Jet Airways,Banglore
+Banglore,9623,Jet Airways,New Delhi
+Delhi,15147,Multiple carriers,Cochin
+Kolkata,9345,Vistara,Banglore
+Kolkata,7757,Jet Airways,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Banglore,11948,Air India,New Delhi
+Delhi,13376,Jet Airways,Cochin
+Kolkata,6117,Air India,Banglore
+Delhi,6171,IndiGo,Cochin
+Kolkata,13626,Jet Airways,Banglore
+Banglore,17471,Jet Airways,New Delhi
+Delhi,7531,Multiple carriers,Cochin
+Delhi,12373,Jet Airways,Cochin
+Delhi,16289,Jet Airways,Cochin
+Banglore,4777,IndiGo,New Delhi
+Banglore,5198,Jet Airways,Delhi
+Kolkata,10844,Jet Airways,Banglore
+Banglore,7171,Air India,Delhi
+Delhi,11942,Air India,Cochin
+Banglore,4423,IndiGo,Delhi
+Delhi,5586,Vistara,Cochin
+Kolkata,11134,Jet Airways,Banglore
+Banglore,4284,Air Asia,New Delhi
+Kolkata,6245,Air India,Banglore
+Banglore,10341,SpiceJet,New Delhi
+Banglore,6860,SpiceJet,New Delhi
+Mumbai,2050,Air India,Hyderabad
+Delhi,5797,Multiple carriers,Cochin
+Banglore,7648,IndiGo,New Delhi
+Banglore,8851,Air India,New Delhi
+Kolkata,13007,Air India,Banglore
+Kolkata,13067,Jet Airways,Banglore
+Banglore,4049,IndiGo,New Delhi
+Kolkata,12692,Jet Airways,Banglore
+Chennai,4667,Air India,Kolkata
+Delhi,8938,Multiple carriers,Cochin
+Delhi,10208,IndiGo,Cochin
+Delhi,7354,Multiple carriers,Cochin
+Banglore,5438,Air India,Delhi
+Kolkata,4107,Air Asia,Banglore
+Kolkata,11134,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Kolkata,14083,Air India,Banglore
+Kolkata,9345,Vistara,Banglore
+Delhi,12373,Jet Airways,Cochin
+Delhi,10196,Multiple carriers,Cochin
+Delhi,5947,IndiGo,Cochin
+Kolkata,13044,Jet Airways,Banglore
+Kolkata,9663,Jet Airways,Banglore
+Banglore,27992,Jet Airways,New Delhi
+Kolkata,7476,IndiGo,Banglore
+Kolkata,10413,Air India,Banglore
+Delhi,10261,Multiple carriers,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Banglore,5176,Air India,Delhi
+Delhi,14714,Jet Airways,Cochin
+Kolkata,9314,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,12192,Multiple carriers,Cochin
+Mumbai,1759,SpiceJet,Hyderabad
+Delhi,4744,IndiGo,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,15029,Jet Airways,Cochin
+Kolkata,4462,IndiGo,Banglore
+Chennai,6300,SpiceJet,Kolkata
+Mumbai,2575,Air India,Hyderabad
+Banglore,11087,Jet Airways,New Delhi
+Delhi,6305,Multiple carriers,Cochin
+Banglore,8290,Vistara,New Delhi
+Banglore,5769,Jet Airways,Delhi
+Banglore,4990,IndiGo,Delhi
+Banglore,6135,Air Asia,New Delhi
+Delhi,5733,IndiGo,Cochin
+Delhi,7670,Multiple carriers,Cochin
+Delhi,12819,Jet Airways,Cochin
+Banglore,4823,IndiGo,Delhi
+Delhi,6979,IndiGo,Cochin
+Kolkata,10493,Air India,Banglore
+Delhi,16111,Air India,Cochin
+Delhi,10651,Air India,Cochin
+Delhi,6600,IndiGo,Cochin
+Delhi,10919,Jet Airways,Cochin
+Kolkata,5198,IndiGo,Banglore
+Banglore,12778,Air India,New Delhi
+Mumbai,2754,IndiGo,Hyderabad
+Delhi,15129,Jet Airways,Cochin
+Delhi,7255,IndiGo,Cochin
+Delhi,14486,Multiple carriers,Cochin
+Delhi,6591,GoAir,Cochin
+Banglore,3573,SpiceJet,Delhi
+Delhi,10262,Jet Airways,Cochin
+Kolkata,14388,Jet Airways,Banglore
+Delhi,14714,Jet Airways,Cochin
+Delhi,10368,Jet Airways,Cochin
+Chennai,3384,SpiceJet,Kolkata
+Kolkata,7742,Air India,Banglore
+Delhi,6386,IndiGo,Cochin
+Banglore,7229,Jet Airways,Delhi
+Kolkata,8891,Air India,Banglore
+Delhi,13587,Multiple carriers,Cochin
+Delhi,8227,IndiGo,Cochin
+Kolkata,12125,Air India,Banglore
+Kolkata,3873,SpiceJet,Banglore
+Delhi,13377,Multiple carriers,Cochin
+Kolkata,10953,Jet Airways,Banglore
+Kolkata,4622,SpiceJet,Banglore
+Kolkata,14231,Jet Airways,Banglore
+Delhi,10262,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Kolkata,8610,Vistara,Banglore
+Delhi,6717,Multiple carriers,Cochin
+Delhi,10877,Multiple carriers,Cochin
+Kolkata,4775,IndiGo,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Banglore,6205,SpiceJet,New Delhi
+Kolkata,14151,Jet Airways,Banglore
+Delhi,6637,Multiple carriers,Cochin
+Banglore,12074,Air India,New Delhi
+Kolkata,4804,IndiGo,Banglore
+Kolkata,7252,IndiGo,Banglore
+Delhi,6069,IndiGo,Cochin
+Delhi,15554,Jet Airways,Cochin
+Chennai,3850,IndiGo,Kolkata
+Delhi,12940,Air India,Cochin
+Kolkata,8844,SpiceJet,Banglore
+Delhi,15190,Jet Airways,Cochin
+Banglore,9134,Jet Airways,New Delhi
+Delhi,11822,Jet Airways,Cochin
+Delhi,15078,Multiple carriers,Cochin
+Mumbai,11005,SpiceJet,Hyderabad
+Delhi,7006,IndiGo,Cochin
+Banglore,4259,IndiGo,New Delhi
+Delhi,11762,Air India,Cochin
+Banglore,8147,Jet Airways,New Delhi
+Kolkata,3841,SpiceJet,Banglore
+Kolkata,4174,IndiGo,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,5583,SpiceJet,Cochin
+Delhi,10262,Jet Airways,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,15129,Jet Airways,Cochin
+Banglore,4668,Vistara,Delhi
+Banglore,4990,IndiGo,Delhi
+Kolkata,6985,IndiGo,Banglore
+Banglore,4823,IndiGo,Delhi
+Kolkata,9345,Vistara,Banglore
+Kolkata,10844,Jet Airways,Banglore
+Delhi,14657,Jet Airways,Cochin
+Delhi,6818,IndiGo,Cochin
+Delhi,11543,Air India,Cochin
+Mumbai,2175,SpiceJet,Hyderabad
+Kolkata,10844,Jet Airways,Banglore
+Mumbai,8040,Jet Airways,Hyderabad
+Kolkata,14571,Jet Airways,Banglore
+Kolkata,14571,Jet Airways,Banglore
+Delhi,12898,Jet Airways,Cochin
+Delhi,14848,Multiple carriers,Cochin
+Delhi,8283,Multiple carriers,Cochin
+Banglore,7229,Jet Airways,Delhi
+Delhi,8405,Multiple carriers,Cochin
+Delhi,19266,Jet Airways,Cochin
+Delhi,11038,Air India,Cochin
+Banglore,8016,Jet Airways,Delhi
+Chennai,3384,SpiceJet,Kolkata
+Delhi,6573,IndiGo,Cochin
+Delhi,12819,Jet Airways,Cochin
+Delhi,15129,Jet Airways,Cochin
+Banglore,3943,IndiGo,Delhi
+Banglore,7832,Jet Airways,New Delhi
+Banglore,6860,IndiGo,New Delhi
+Banglore,4823,IndiGo,Delhi
+Banglore,5228,Air India,Delhi
+Kolkata,13364,Jet Airways,Banglore
+Banglore,13555,Jet Airways,New Delhi
+Chennai,5277,IndiGo,Kolkata
+Kolkata,13243,Air India,Banglore
+Delhi,9794,Multiple carriers,Cochin
+Banglore,8016,Jet Airways,Delhi
+Delhi,13377,Multiple carriers,Cochin
+Kolkata,12692,Jet Airways,Banglore
+Kolkata,10697,Air India,Banglore
+Chennai,3384,SpiceJet,Kolkata
+Delhi,6734,IndiGo,Cochin
+Kolkata,10844,Jet Airways,Banglore
+Banglore,5228,Air India,Delhi
+Kolkata,8891,Air India,Banglore
+Chennai,3384,IndiGo,Kolkata
+Delhi,17057,Multiple carriers,Cochin
+Kolkata,3480,IndiGo,Banglore
+Banglore,4423,SpiceJet,Delhi
+Kolkata,14178,Jet Airways,Banglore
+Delhi,4760,SpiceJet,Cochin
+Kolkata,14151,Jet Airways,Banglore
+Kolkata,12681,Jet Airways,Banglore
+Delhi,4886,Jet Airways,Cochin
+Kolkata,3807,Air Asia,Banglore
+Kolkata,4804,IndiGo,Banglore
+Banglore,5694,IndiGo,New Delhi
+Delhi,10197,Multiple carriers,Cochin
+Banglore,4077,IndiGo,Delhi
+Kolkata,14781,Jet Airways,Banglore
+Kolkata,5224,IndiGo,Banglore
+Kolkata,4804,IndiGo,Banglore
+Kolkata,8586,Jet Airways,Banglore
+Kolkata,7662,Air India,Banglore
+Delhi,18550,Jet Airways,Cochin
+Kolkata,8610,Vistara,Banglore
+Banglore,7229,Jet Airways,Delhi
+Kolkata,12009,Air India,Banglore
+Kolkata,14151,Jet Airways,Banglore
+Delhi,4729,Air India,Cochin
+Delhi,7931,Air India,Cochin
+Delhi,12898,Jet Airways,Cochin
+Delhi,16289,Jet Airways,Cochin
+Delhi,13292,Jet Airways,Cochin
+Delhi,7618,Multiple carriers,Cochin
+Delhi,13377,Multiple carriers,Cochin
+Kolkata,5192,Air Asia,Banglore
+Delhi,7268,Multiple carriers,Cochin
+Kolkata,12384,Jet Airways,Banglore
